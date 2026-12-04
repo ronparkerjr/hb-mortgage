@@ -35,10 +35,10 @@
     --accent: 39 49% 56%;
     --accent-foreground: 213 66% 18%;
 
-    /* CTA: Champagne Gold with deep navy text */
-    --cta: 39 49% 56%;
-    --cta-foreground: 213 66% 18%;
-    --cta-hover: 39 49% 48%;
+    /* CTA: Deep Navy background with Champagne Gold text */
+    --cta: 213 66% 34%;
+    --cta-foreground: 39 49% 56%;
+    --cta-hover: 213 70% 42%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -88,9 +88,9 @@
     --accent: 39 49% 56%;
     --accent-foreground: 213 66% 18%;
 
-    --cta: 39 49% 56%;
-    --cta-foreground: 213 66% 18%;
-    --cta-hover: 39 49% 48%;
+    --cta: 213 70% 42%;
+    --cta-foreground: 39 49% 56%;
+    --cta-hover: 213 74% 50%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
