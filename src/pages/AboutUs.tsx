@@ -20,9 +20,9 @@ import { CompactHero } from "@/components/CompactHero";
  */
 const AboutUs = () => {
   const philosophyImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/f644e173-f892-429f-8211-cb886ed8140f.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/280fb2c0-7d72-41a6-bb1a-d084019e5afb.png";
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/4f8fb187-c4b8-40de-baf4-c47968308800.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/eb8212ad-cd90-43e4-b750-313accb5f0b8.png";
 
   return (
     <>
@@ -32,7 +32,7 @@ const AboutUs = () => {
         title="A local mortgage team that stays with you"
         subtitle="Home Base Mortgage Group helps homebuyers and homeowners across Maine and New Hampshire. We work directly with you from your first question through closing — explaining your options, comparing the trade-offs, and keeping your transaction moving."
         bgImage={heroImg}
-        bgAlt="The friendly local HB Mortgage Group team meeting with clients in their Saco office"
+        bgAlt="A welcoming modern HB Mortgage Group office interior in Saco, Maine"
         meta={{
           title: "About Us — A local mortgage team that stays with you",
           description:
@@ -50,7 +50,7 @@ const AboutUs = () => {
             <div className="overflow-hidden rounded-[var(--radius)] shadow-lg">
               <img
                 src={philosophyImg}
-                alt="A mortgage advisor reviewing financing options with clients at a desk"
+                alt="An organized desk with open mortgage documents, a pen, and reading glasses"
                 className="aspect-[4/3] w-full object-cover"
                 loading="lazy"
               />

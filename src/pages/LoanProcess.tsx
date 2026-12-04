@@ -11,7 +11,7 @@ import { company, APPLY_URL } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/bbed4fe0-7f9a-4c89-bede-d78b2fe1ef2c.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/4162b89c-f089-4846-aa98-cd59b7e73a26.png";
 
 /**
  * Loan Process Page (`/loan-process`).

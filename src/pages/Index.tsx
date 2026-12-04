@@ -36,7 +36,7 @@ const Index = () => {
     path: "/",
   });
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/5ed69dbb-5689-40fe-b40c-0105bdc18abc.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/d931af73-ce50-4dfd-ba9b-1381fd522eba.png";
 
   return (
     <>
@@ -243,8 +243,8 @@ const Index = () => {
           <div className="relative order-2 lg:order-1">
             <div className="overflow-hidden rounded-[var(--radius)] shadow-lg">
               <img
-                src="https://vibe.filesafe.space/1788700173943534517/assets/3c6e614b-76e0-44c7-b692-5f823defe945.png"
-                alt="A mortgage advisor reviewing home listings with a couple at a sunlit kitchen table"
+                src="https://vibe.filesafe.space/1788700173943534517/assets/28ea95c9-a791-460a-8e2e-d755abc4f70a.png"
+                alt="A tidy mortgage advisor's desk with loan documents and a calculator"
                 className="aspect-[4/3] w-full object-cover"
                 loading="lazy"
               />

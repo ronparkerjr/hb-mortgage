@@ -5,7 +5,7 @@ import { company } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/b457c151-7607-4526-a169-7a64e7726741.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/52db862f-aa73-40ad-b7d6-15717b7b166d.png";
 
 /**
  * Mortgage Basics Page (`/mortgage-basics`).

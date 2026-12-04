@@ -3,14 +3,14 @@ import { Calculator } from "lucide-react";
 import { company } from "@/lib/nav";
 
 const heroImg =
-  "https://vibe.filesafe.space/1788700173943534517/assets/f3ba32fa-26ce-4b40-a0b2-14080212c319.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/189918d0-c805-44f5-b0b0-b3c01d881cb6.png";
 
 export const CalculatorHero = () => (
   <section className="relative overflow-hidden bg-primary text-primary-foreground">
     <div className="absolute inset-0">
       <img
         src={heroImg}
-        alt="A person using a mortgage payment calculator on a laptop with financial charts on screen"
+        alt="A financial calculator and mortgage rate sheets on a clean desk"
         className="h-full w-full object-cover"
         loading="eager"
         fetchPriority="high"

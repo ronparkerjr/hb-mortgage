@@ -5,7 +5,7 @@ import { company } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/62930a28-19df-46fe-a9ee-870d8e8a78b0.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/17afeb5c-431f-4523-b504-c572174adbcc.png";
 
 /**
  * Blog Index Page (`/blog`).

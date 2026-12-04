@@ -37,7 +37,7 @@ import { CompactHero } from "@/components/CompactHero";
  */
 const HomeRefinance = () => {
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/9092792a-ecd1-4fc6-9dd5-598c05090f4e.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/04c60919-de86-4ec9-8a38-344325d30556.png";
 
   return (
     <>
@@ -47,7 +47,7 @@ const HomeRefinance = () => {
         title="See Whether Refinancing Fits Your Goals"
         subtitle="Refinancing can change your payment, your term, or your overall financing — but a lower monthly payment doesn't always mean lower lifetime cost. We'll help you compare the real trade-offs so you can decide what makes sense for your home and your plans."
         bgImage={heroImg}
-        bgAlt="A homeowner reviewing refinance documents at a sunlit kitchen table"
+        bgAlt="Mortgage refinance documents, pen, and calculator on a clean desk"
         meta={{
           title: "Refinance Your Mortgage — Compare Your Options",
           description:

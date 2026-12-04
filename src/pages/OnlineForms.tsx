@@ -11,7 +11,7 @@ import { company, APPLY_URL } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/346b9bab-aa1e-441e-9aab-baaaf4156b3d.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/0ca340ca-ac7e-4bfa-93cb-4ee2b49213f9.png";
 
 /**
  * Online Forms Page (`/online-forms`).

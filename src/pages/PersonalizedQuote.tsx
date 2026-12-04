@@ -26,7 +26,7 @@ const PersonalizedQuote = () => {
   });
   // No default goal — visitor selects their own.
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/11dbeb8f-89eb-428f-8f32-bd17d5116974.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/a91257a8-77d6-4f8f-815e-9787df08087b.png";
 
   return (
     <>
@@ -35,7 +35,7 @@ const PersonalizedQuote = () => {
         <div className="absolute inset-0">
           <img
             src={heroImg}
-            alt="A mortgage advisor on a phone call discussing personalized financing options"
+            alt="A personalized mortgage quote document on a desk with a pen and coffee cup"
             className="h-full w-full object-cover"
             loading="eager"
             fetchPriority="high"

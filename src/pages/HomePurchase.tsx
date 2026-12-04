@@ -32,7 +32,7 @@ import { CompactHero } from "@/components/CompactHero";
  */
 const HomePurchase = () => {
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/ecb65346-2047-4949-b8d9-55c2f8978b87.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/0a17d270-c7f7-404f-bca6-0d1b3dcb0c49.png";
 
   return (
     <>
@@ -42,7 +42,7 @@ const HomePurchase = () => {
         title="Make Your Next Move With a Clear Mortgage Plan"
         subtitle="Whether it's your first home or your next one, HB starts with your goals and payment expectations — then helps you understand the right next steps. You work directly with our team from first conversation through closing."
         bgImage={heroImg}
-        bgAlt="A couple receiving the keys to their new New England colonial home at golden hour"
+        bgAlt="House keys resting on a kitchen counter for a new homeowner"
         meta={{
           title: "Buy a Home — Mortgage Purchase Guidance",
           description:

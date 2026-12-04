@@ -11,7 +11,7 @@ import { company } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/1eac8536-7f16-45dc-9e64-11493a4c9c5c.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/46069ce4-236d-49f8-bf1f-495ee9c76d28.png";
 
 /**
  * FAQ Page (`/faq`).

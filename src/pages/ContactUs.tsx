@@ -21,7 +21,7 @@ import { CompactHero } from "@/components/CompactHero";
 const ContactUs = () => {
   const mapQuery = encodeURIComponent(`${company.addressLines.join(", ")}`);
   const heroImg =
-    "https://vibe.filesafe.space/1788700173943534517/assets/606deb57-408b-4670-9b83-78f6d4b006e3.png";
+    "https://vibe.filesafe.space/1788700173943534517/assets/4f3520b0-3c36-4b63-a136-de160afc1d8f.png";
 
   return (
     <>
@@ -31,7 +31,7 @@ const ContactUs = () => {
         title="Let's Talk About Your Next Step"
         subtitle="Reach the HB Mortgage Group team by phone, email, or the inquiry form below. We serve homebuyers and homeowners across Maine & New Hampshire — and we're glad to start with your questions."
         bgImage={heroImg}
-        bgAlt="The welcoming front entrance of HB Mortgage Group's Scarborough, Maine office"
+        bgAlt="A welcoming reception desk and office phone at HB Mortgage Group in Saco, Maine"
         meta={{
           title: "Contact Us — Scarborough, Maine Mortgage Team",
           description:

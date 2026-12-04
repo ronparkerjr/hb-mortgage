@@ -13,7 +13,7 @@ import { company } from "@/lib/nav";
 import { CompactHero } from "@/components/CompactHero";
 
 const HERO_IMG =
-  "https://vibe.filesafe.space/1788700173943534517/assets/43c5328c-6580-40bf-a127-953a6902b373.png";
+  "https://vibe.filesafe.space/1788700173943534517/assets/7d12a000-a542-4db1-9917-f70106670ce8.png";
 
 /**
  * Loan Programs Overview Page (`/loan-programs`).
@@ -27,7 +27,7 @@ export const LoanPrograms = () => {
         title="Which Mortgage is Right for You?"
         subtitle="There are a number of different types of home loans available to you, and it can pay to familiarize yourself with them. Luckily we're here to help you choose the best type of home loan for your needs."
         bgImage={HERO_IMG}
-        bgAlt="Mortgage loan program documents and calculator on a desk"
+        bgAlt="A row of New England style homes on a tree-lined autumn street"
         meta={{
           title: "Loan Programs — Conventional, FHA, VA & Jumbo",
           description:
