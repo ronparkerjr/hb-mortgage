@@ -9,7 +9,7 @@ interface BrandMarkProps {
 }
 
 const NEW_LOGO_URL =
-  "https://vibe.filesafe.space/1788700173943534517/attachments/b0f98c3b-82b0-4531-bf02-19513523a41c.png";
+  "https://vibe.filesafe.space/1788700173943534517/attachments/c1b8d6e1-a3bc-43c9-8131-4a8cb5454d95.png";
 
 /**
  * HB Mortgage Group brand mark using the official full house-roof logo image.
