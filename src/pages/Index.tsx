@@ -107,7 +107,12 @@ const Index = () => {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
-              <Button asChild variant="onDarkOutline" size="lg">
+              <Button
+                asChild
+                variant="cta"
+                size="lg"
+                className="border border-white shadow-md hover:border-white"
+              >
                 <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
                   Start My Application
                 </a>
