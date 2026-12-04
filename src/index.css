@@ -31,14 +31,14 @@
     --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
 
-    /* Accent: Gold */
-    --accent: 43 55% 45%;
-    --accent-foreground: 222 47% 11%;
+    /* Accent: Refined Champagne Gold (#C5A059) */
+    --accent: 39 49% 56%;
+    --accent-foreground: 213 66% 18%;
 
-    /* CTA: Gold */
-    --cta: 41 80% 47%;
-    --cta-foreground: 222 47% 11%;
-    --cta-hover: 41 74% 40%;
+    /* CTA: Champagne Gold with deep navy text */
+    --cta: 39 49% 56%;
+    --cta-foreground: 213 66% 18%;
+    --cta-hover: 39 49% 48%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -85,12 +85,12 @@
     --muted: 217 33% 17%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 43 55% 55%;
-    --accent-foreground: 222 47% 7%;
+    --accent: 39 49% 56%;
+    --accent-foreground: 213 66% 18%;
 
-    --cta: 41 82% 52%;
-    --cta-foreground: 222 47% 7%;
-    --cta-hover: 41 76% 45%;
+    --cta: 39 49% 56%;
+    --cta-foreground: 213 66% 18%;
+    --cta-hover: 39 49% 48%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
