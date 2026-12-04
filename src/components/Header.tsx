@@ -58,7 +58,7 @@ function DesktopDropdown({ group }: { group: NavGroup }) {
       >
         <button
           type="button"
-          className="relative z-10 flex h-16 items-center gap-1 whitespace-nowrap rounded-md px-1.5 text-xs font-semibold text-foreground/90 transition-colors hover:text-primary xl:px-2.5 xl:text-sm lg:h-[4.5rem]"
+          className="relative z-10 flex h-auto items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-2 text-xs font-semibold text-foreground/90 transition-colors hover:text-primary xl:px-2.5 xl:text-sm"
         >
           {group.label}
           <ChevronDown
@@ -236,7 +236,7 @@ export const Header = () => {
 
       {/* Main bar */}
       <div className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-        <div className="container-hb flex h-16 items-center justify-between gap-2 xl:gap-4 lg:h-[4.5rem]">
+        <div className="container-hb flex min-h-20 items-center justify-between gap-2 py-2 sm:min-h-24 sm:py-2.5 lg:min-h-[7.5rem] lg:py-3 xl:gap-4">
           <BrandMark />
 
           {/* Desktop nav */}
