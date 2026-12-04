@@ -45,9 +45,14 @@ const CtaLink = ({
     </>
   );
 
+  const buttonClasses =
+    variant === "cta"
+      ? "border border-white shadow-md hover:border-white"
+      : undefined;
+
   if (isExternal) {
     return (
-      <Button asChild variant={variant} size="lg">
+      <Button asChild variant={variant} size="lg" className={buttonClasses}>
         <a href={to} target="_blank" rel="noopener noreferrer">
           {inner}
         </a>
@@ -56,13 +61,13 @@ const CtaLink = ({
   }
   if (isTelOrMail) {
     return (
-      <Button asChild variant={variant} size="lg">
+      <Button asChild variant={variant} size="lg" className={buttonClasses}>
         <a href={to}>{inner}</a>
       </Button>
     );
   }
   return (
-    <Button asChild variant={variant} size="lg">
+    <Button asChild variant={variant} size="lg" className={buttonClasses}>
       <Link to={to}>{inner}</Link>
     </Button>
   );

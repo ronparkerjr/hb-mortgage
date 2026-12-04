@@ -65,7 +65,12 @@ const PersonalizedQuote = () => {
               &mdash; so you can decide with clarity.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Button asChild variant="cta" size="lg">
+              <Button
+                asChild
+                variant="cta"
+                size="lg"
+                className="border border-white shadow-md hover:border-white"
+              >
                 <a href={company.phoneHref}>
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   {company.phone}
