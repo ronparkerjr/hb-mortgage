@@ -31,14 +31,14 @@
     --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
 
-    /* Accent: Emerald (#059669) */
-    --accent: 160 95% 30%;
-    --accent-foreground: 0 0% 100%;
+    /* Accent: Gold */
+    --accent: 43 55% 45%;
+    --accent-foreground: 222 47% 11%;
 
-    /* CTA: Warm Amber (#D97706) */
-    --cta: 32 92% 44%;
-    --cta-foreground: 0 0% 100%;
-    --cta-hover: 32 92% 38%;
+    /* CTA: Gold */
+    --cta: 41 80% 47%;
+    --cta-foreground: 222 47% 11%;
+    --cta-hover: 41 74% 40%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -85,12 +85,12 @@
     --muted: 217 33% 17%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 160 95% 36%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 43 55% 55%;
+    --accent-foreground: 222 47% 7%;
 
-    --cta: 32 92% 50%;
-    --cta-foreground: 0 0% 100%;
-    --cta-hover: 32 92% 44%;
+    --cta: 41 82% 52%;
+    --cta-foreground: 222 47% 7%;
+    --cta-hover: 41 76% 45%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;

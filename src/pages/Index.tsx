@@ -86,7 +86,7 @@ const Index = () => {
             </span>
 
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.5rem]">
-              Your Home. Your Goals. A Mortgage Team That Stays With You.
+              Your home. Your goals. A mortgage team that stays with you.
             </h1>
 
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-primary-foreground/85">

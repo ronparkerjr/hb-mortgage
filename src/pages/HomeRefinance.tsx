@@ -85,7 +85,7 @@ const HomeRefinance = () => {
               {
                 icon: Home,
                 title: "Access equity when suitable",
-                body: "If you're considering tapping your home's equity, we'll talk through what may be available and whether it fits your situation &mdash; after confirming the specific products.",
+                body: "If you're considering tapping your home's equity, we'll walk through what may be available and how it fits your goals — once we confirm the specific products and programs for your situation.",
               },
             ].map(({ icon: Icon, title, body }) => (
               <div key={title} className="surface-card flex flex-col p-7">
@@ -99,6 +99,58 @@ const HomeRefinance = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ===================== REFINANCE OPTIONS WE HELP WITH ===================== */}
+      <section className="section">
+        <div className="container-hb">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow">Refinance options</span>
+            <h2 className="mt-3 h2">Refinancing we help with</h2>
+            <p className="mt-3 lead">
+              Whatever your goal, we&rsquo;ll compare the options that fit your
+              situation &mdash; and explain the trade-offs before you decide.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "Rate &amp; term refinances",
+                body: "Change your interest rate, your loan term, or both &mdash; to lower your payment, pay off your loan sooner, or move off an adjustable-rate mortgage.",
+              },
+              {
+                title: "Cash-out refinances",
+                body: "Replace your current mortgage with a new loan for more than you owe and take the difference in cash &mdash; for improvements, debt consolidation, or other goals.",
+              },
+              {
+                title: "HELOCs",
+                body: "A home equity line of credit lets you borrow against your equity as needed, with flexible draws and a revolving credit line.",
+              },
+              {
+                title: "HELOANS",
+                body: "A home equity loan gives you a lump sum up front with a fixed rate and predictable monthly payments &mdash; a steady way to tap your equity.",
+              },
+            ].map(({ title, body }) => (
+              <div key={title} className="surface-card flex flex-col p-6">
+                <h3
+                  className="h3"
+                  dangerouslySetInnerHTML={{ __html: title }}
+                />
+                <p
+                  className="mt-3 text-sm leading-relaxed text-muted-foreground"
+                  dangerouslySetInnerHTML={{ __html: body }}
+                />
+              </div>
+            ))}
+          </div>
+
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground">
+            Available programs and terms depend on your situation and the
+            lender&rsquo;s underwriting review. We&rsquo;ll confirm what&rsquo;s
+            available before you commit.
+          </p>
         </div>
       </section>
 

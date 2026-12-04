@@ -1,11 +1,7 @@
 import {
   Home,
   RefreshCw,
-  Calculator,
-  BookOpen,
   FileText,
-  HelpCircle,
-  Newspaper,
   MapPin,
   Star,
   type LucideIcon,
@@ -72,30 +68,6 @@ export const primaryNav: NavTop[] = [
           icon: RefreshCw,
         },
         {
-          label: "Mortgage Basics",
-          to: "/mortgage-basics",
-          description: "Plain-English guides to key mortgage concepts.",
-          icon: BookOpen,
-        },
-        {
-          label: "Online Forms",
-          to: "/online-forms",
-          description: "Application and pre-qualification forms.",
-          icon: FileText,
-        },
-        {
-          label: "FAQ",
-          to: "/faq",
-          description: "Answers to common mortgage questions.",
-          icon: HelpCircle,
-        },
-        {
-          label: "Blog",
-          to: "/blog",
-          description: "Industry news and homebuyer insights.",
-          icon: Newspaper,
-        },
-        {
           label: "Our Reviews",
           to: "/#client-reviews",
           description: "Verified client feedback from Google.",
@@ -135,10 +107,12 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
     title: "Resources",
     links: [
       { label: "Loan Process", to: "/loan-process" },
-      { label: "Mortgage Basics", to: "/mortgage-basics" },
-      { label: "Online Forms", to: "/online-forms" },
-      { label: "FAQ", to: "/faq" },
-      { label: "Blog", to: "/blog" },
+      { label: "Our Reviews", to: "/#client-reviews" },
+      {
+        label: "Leave a Review",
+        to: "#",
+        href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Scarborough+ME",
+      },
     ],
   },
   {
@@ -170,7 +144,7 @@ export const company = {
   phoneHref: "tel:+12072155071",
   email: "ian@hbmortgagegroup.com",
   emailHref: "mailto:ian@hbmortgagegroup.com",
-  addressLines: ["243 US Route 1", "Scarborough, ME 04074"],
+  addressLines: ["4 Taylor Berry Lane", "Saco, ME 04072"],
   serviceArea: "Maine & New Hampshire",
   nmlsConsumerAccessUrl: "https://www.nmlsconsumeraccess.org/",
 } as const;

@@ -176,11 +176,135 @@ export const LoanPrograms = () => {
                 Underwriting &amp; Qualification Note:
               </strong>{" "}
               All mortgage applications are subject to formal lender
-              underwriting review, credit check, and appraisal. Home Base
-              Mortgage Group, LLC compares options and processes loans directly
-              with you throughout your transaction.
+              underwriting review, credit check, and appraisal (if required).
+              Home Base Mortgage Group, LLC compares options and processes loans
+              directly with you throughout your transaction.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* ===================== MORE LOAN PROGRAMS ===================== */}
+      <section className="section bg-primary/5">
+        <div className="container-hb">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow">More programs</span>
+            <h2 className="mt-3 h2">Specialized loan programs</h2>
+            <p className="mt-3 lead">
+              Beyond the standard options, we help clients compare a range of
+              specialized programs tailored to different goals and situations.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                title: "USDA / RD Loans",
+                body: "U.S. Department of Agriculture Rural Development loans offer low- or zero-down financing for eligible properties in qualifying rural areas.",
+              },
+              {
+                title: "DSCR Loans",
+                body: "Debt Service Coverage Ratio loans qualify investors based on a property&rsquo;s rental income rather than personal income &mdash; ideal for investment properties.",
+              },
+              {
+                title: "Bank Statement Loans",
+                body: "Bank statement programs help self-employed borrowers qualify using deposited income in lieu of traditional tax returns.",
+              },
+              {
+                title: "Doctor Loans",
+                body: "Physician and medical professional loans offer flexible down payments and terms designed for clients with strong future earning potential.",
+              },
+              {
+                title: "New Construction Loans",
+                body: "Financing for newly built homes, with options that align draws and closings with your builder&rsquo;s construction timeline.",
+              },
+              {
+                title: "HELOCs",
+                body: "Home Equity Lines of Credit let you borrow against your equity as needed, with flexible draws and a revolving line.",
+              },
+              {
+                title: "HELOANS",
+                body: "Home Equity Loans provide a lump sum up front with a fixed rate and predictable payments &mdash; a steady way to tap your equity.",
+              },
+            ].map(({ title, body }) => (
+              <div key={title} className="surface-card flex flex-col p-6">
+                <h3 className="h3">{title}</h3>
+                <p
+                  className="mt-3 text-sm leading-relaxed text-muted-foreground"
+                  dangerouslySetInnerHTML={{ __html: body }}
+                />
+              </div>
+            ))}
+          </div>
+
+          <div className="mx-auto mt-10 flex max-w-3xl items-start gap-3 rounded-[var(--radius)] border border-border bg-muted/40 p-5 text-sm text-muted-foreground">
+            <CheckCircle2
+              className="mt-0.5 h-5 w-5 flex-none text-accent"
+              aria-hidden="true"
+            />
+            <p>
+              <strong className="font-semibold text-foreground">
+                Underwriting &amp; Qualification Note:
+              </strong>{" "}
+              All mortgage applications are subject to formal lender
+              underwriting review, credit check, and appraisal (if required).
+              Home Base Mortgage Group, LLC compares options and processes loans
+              directly with you throughout your transaction.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ===================== WHY USE A BROKER ===================== */}
+      <section className="section">
+        <div className="container-hb">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow">Why use a broker</span>
+            <h2 className="mt-3 h2">A broker vs. a bank</h2>
+            <p className="mt-3 lead">
+              Over the last decade, mortgage brokers have steadily grown their
+              share of new home-loan originations &mdash; and for good reason.
+              Here&rsquo;s why working with a broker can be the smarter choice.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "Licensed &amp; accountable",
+                body: "Brokers are licensed, regulated professionals who answer directly to you &mdash; not to a single institution&rsquo;s quotas.",
+              },
+              {
+                title: "Faster",
+                body: "Brokers shop multiple lenders at once, so you don&rsquo;t wait in a single bank&rsquo;s queue. We keep your file moving.",
+              },
+              {
+                title: "Cheaper",
+                body: "By comparing lenders, we help you find competitive rates and closing costs &mdash; without overpromising the lowest rate.",
+              },
+              {
+                title: "Easier",
+                body: "One team, one application, one point of contact. We handle the coordination so you don&rsquo;t start over with every lender.",
+              },
+            ].map(({ title, body }) => (
+              <div key={title} className="surface-card flex flex-col p-6">
+                <h3
+                  className="h3"
+                  dangerouslySetInnerHTML={{ __html: title }}
+                />
+                <p
+                  className="mt-3 text-sm leading-relaxed text-muted-foreground"
+                  dangerouslySetInnerHTML={{ __html: body }}
+                />
+              </div>
+            ))}
+          </div>
+
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground">
+            Brokers now originate a substantial and growing share of new
+            mortgages nationwide &mdash; a shift driven by borrowers who want
+            choice, speed, and a team that shops on their behalf.
+          </p>
         </div>
       </section>
 

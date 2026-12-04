@@ -7,6 +7,7 @@ import {
   Compass,
   ShieldCheck,
   ClipboardList,
+  Hammer,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { company, APPLY_URL } from "@/lib/nav";
@@ -15,7 +16,7 @@ import { CompactHero } from "@/components/CompactHero";
 /**
  * About Us page.
  * Owner's service philosophy, direct relationship, educational approach, local focus.
- * No invented founding story, experience count, or awards.
+ * No invented founding story or awards.
  */
 const AboutUs = () => {
   const philosophyImg =
@@ -27,13 +28,13 @@ const AboutUs = () => {
     <>
       {/* ===================== PAGE HERO ===================== */}
       <CompactHero
-        eyebrow="Based in Scarborough"
-        title="A Local Mortgage Team That Stays With You"
+        eyebrow="Based in Saco"
+        title="A local mortgage team that stays with you"
         subtitle="Home Base Mortgage Group helps homebuyers and homeowners across Maine and New Hampshire. We work directly with you from your first question through closing — explaining your options, comparing the trade-offs, and keeping your transaction moving."
         bgImage={heroImg}
-        bgAlt="The friendly local HB Mortgage Group team meeting with clients in their Scarborough office"
+        bgAlt="The friendly local HB Mortgage Group team meeting with clients in their Saco office"
         meta={{
-          title: "About Us — A Local Mortgage Team That Stays With You",
+          title: "About Us — A local mortgage team that stays with you",
           description:
             "Home Base Mortgage Group is a local Maine and New Hampshire residential mortgage team. Work directly with us from first question to closing — educational, personalized service, no handoffs.",
           path: "/about-us",
@@ -67,7 +68,7 @@ const AboutUs = () => {
           <div className="order-1 lg:order-2">
             <span className="eyebrow">Our Approach</span>
             <h2 className="mt-3 h2">
-              Personal Guidance, From First Question to Closing
+              Personal guidance, from first question to closing
             </h2>
             <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
@@ -94,12 +95,12 @@ const AboutUs = () => {
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Button asChild variant="quote">
                 <Link to="/contact-us">
-                  Let&rsquo;s Talk About Your Goals
+                  Let&rsquo;s talk about your goals
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
               <Button asChild variant="outline">
-                <Link to="/home-purchase">Explore Buying a Home</Link>
+                <Link to="/home-purchase">Explore buying a home</Link>
               </Button>
             </div>
           </div>
@@ -111,7 +112,7 @@ const AboutUs = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">What Sets HB Apart</span>
-            <h2 className="mt-3 h2">A Different Kind of Mortgage Experience</h2>
+            <h2 className="mt-3 h2">A different kind of mortgage experience</h2>
             <p className="mt-3 lead">
               The difference is in how we work &mdash; directly, patiently, and
               with you at the center of every decision.
@@ -161,7 +162,7 @@ const AboutUs = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">How We Work</span>
-            <h2 className="mt-3 h2">Goals First, Application When Ready</h2>
+            <h2 className="mt-3 h2">Goals first, application when ready</h2>
             <p className="mt-3 lead">
               We earn your trust by explaining the path &mdash; not by rushing
               you into it.
@@ -220,43 +221,102 @@ const AboutUs = () => {
         </div>
       </section>
 
+      {/* ===================== WHY HOMEOWNERS CHOOSE HB ===================== */}
+      <section className="section bg-primary text-primary-foreground">
+        <div className="container-hb">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow">Why HB</span>
+            <h2 className="mt-3 h2 text-primary-foreground">
+              Not a 9-to-5, check-the-box lender
+            </h2>
+            <p className="mt-3 lead text-primary-foreground/85">
+              We&rsquo;re available after hours and on weekends, we bring over
+              40 years of combined experience to every file, and we take pride
+              in pre-qualifying correctly so the loans we start actually reach
+              the closing table.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "Available after hours",
+                body: "We&rsquo;re not a 9-to-5 shop. Reach us evenings and weekends when your schedule allows.",
+              },
+              {
+                title: "40+ years of experience",
+                body: "Decades of combined experience in the office mean fewer surprises and a smoother path to closing.",
+              },
+              {
+                title: "Pre-qualification done right",
+                body: "We take pride in pre-qualifying correctly &mdash; so the loans we start reach the closing table.",
+              },
+              {
+                title: "Local, with real resources",
+                body: "We&rsquo;re local people with a network of resources to help with far more than just the loan.",
+              },
+            ].map(({ title, body }) => (
+              <div
+                key={title}
+                className="rounded-[var(--radius)] border border-primary-foreground/15 bg-primary-foreground/5 p-6"
+              >
+                <h3
+                  className="h3 text-primary-foreground"
+                  dangerouslySetInnerHTML={{ __html: title }}
+                />
+                <p
+                  className="mt-3 text-sm leading-relaxed text-primary-foreground/80"
+                  dangerouslySetInnerHTML={{ __html: body }}
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ===================== WHO WE SERVE ===================== */}
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Who We Serve</span>
             <h2 className="mt-3 h2">
-              Built for Buyers, Homeowners &amp; Realtors
+              Built for buyers, homeowners, builders &amp; realtors
             </h2>
             <p className="mt-3 lead">
               Whether you&rsquo;re buying your first home, refinancing the one
-              you love, or guiding clients as a real estate agent, HB is ready
-              to help.
+              you love, building new, or guiding clients as a real estate agent,
+              HB is ready to help.
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {[
               {
                 icon: ClipboardList,
                 title: "Homebuyers",
                 body: "First-time and experienced buyers across Maine and New Hampshire. We start with your goals and map out the financing that fits.",
-                link: { label: "Explore Buying a Home", to: "/home-purchase" },
+                link: { label: "Explore buying a home", to: "/home-purchase" },
               },
               {
                 icon: HeartHandshake,
                 title: "Homeowners",
                 body: "Considering a refinance or your home equity options? We&rsquo;ll help you compare the trade-offs before you decide.",
                 link: {
-                  label: "Review Refinance Options",
+                  label: "Review refinance options",
                   to: "/home-refinance",
                 },
               },
               {
+                icon: Hammer,
+                title: "Builders",
+                body: "Construction and new-construction financing that aligns with your build timeline and draw schedule.",
+                link: { label: "Explore loan programs", to: "/loan-programs" },
+              },
+              {
                 icon: Users,
-                title: "Real Estate Agents",
+                title: "Real estate agents",
                 body: "A dependable mortgage partner who communicates, coordinates, and helps your buyers understand their financing.",
-                link: { label: "Partner With HB", to: "/contact-us" },
+                link: { label: "Partner with HB", to: "/contact-us" },
               },
             ].map(({ icon: Icon, title, body, link }) => (
               <div key={title} className="surface-card flex flex-col p-7">
@@ -264,9 +324,10 @@ const AboutUs = () => {
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <h3 className="mt-5 h3">{title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                  {body}
-                </p>
+                <p
+                  className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground"
+                  dangerouslySetInnerHTML={{ __html: body }}
+                />
                 <Link
                   to={link.to}
                   className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
@@ -294,7 +355,7 @@ const AboutUs = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Let&rsquo;s Find Your Next Step Home
+                Let&rsquo;s find your next step home
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
                 Have a question or ready to get started? We&rsquo;ll help you
@@ -303,13 +364,13 @@ const AboutUs = () => {
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
                   <Link to="/contact-us">
-                    Talk With Our Team
+                    Talk with our team
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </Button>
                 <Button asChild variant="onDarkOutline" size="lg">
                   <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                    Start My Application
+                    Start my application
                   </a>
                 </Button>
               </div>
