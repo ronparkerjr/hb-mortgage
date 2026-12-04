@@ -30,7 +30,7 @@ export const BrandMark = ({
         src={NEW_LOGO_URL}
         alt="HB Mortgage Group"
         className={cn(
-          "h-16 w-auto max-w-[320px] object-contain transition-transform duration-300 group-hover:scale-105 sm:h-20 lg:h-24",
+          "h-12 w-auto max-w-[300px] object-contain py-0.5 transition-transform duration-300 group-hover:scale-105 sm:h-16 lg:h-20",
           variant === "light" && "brightness-0 invert",
         )}
       />

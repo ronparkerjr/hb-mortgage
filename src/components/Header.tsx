@@ -236,7 +236,7 @@ export const Header = () => {
 
       {/* Main bar */}
       <div className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-        <div className="container-hb flex min-h-20 items-center justify-between gap-2 py-2 sm:min-h-24 sm:py-2.5 lg:min-h-[7.5rem] lg:py-3 xl:gap-4">
+        <div className="container-hb flex min-h-16 items-center justify-between gap-2 py-1.5 sm:min-h-20 sm:py-2 lg:min-h-24 lg:py-2 xl:gap-4">
           <BrandMark />
 
           {/* Desktop nav */}
