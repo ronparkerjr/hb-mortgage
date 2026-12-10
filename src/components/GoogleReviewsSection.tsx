@@ -12,14 +12,14 @@ import {
 } from "@/components/GoogleReviewCard";
 
 /**
- * Verified Google Business Reviews Data for Home Base Mortgage Group, LLC (Scarborough, ME)
+ * Verified Google Business Reviews Data for Home Base Mortgage Group, LLC (Saco, ME)
  * All 18 reviews copied directly from the business's Google Reviews page by the owner.
  * Overall rating: 5.0 across 18 Google reviews (all five-star).
  * Verification date: September 2026
  */
 export const VERIFIED_GOOGLE_DATA = {
   businessName: "Home Base Mortgage Group, LLC",
-  location: "Scarborough, ME",
+  location: "Saco, ME",
   overallRating: 5.0,
   totalReviews: 18,
   verificationDate: "September 2026",

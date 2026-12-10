@@ -139,7 +139,7 @@ export const LoanProcess = () => {
                           credit, and type of credit established. When you begin
                           shopping around for a new credit card or a loan, every
                           time a lender runs your credit report it adversely
-                          effects your credit score. It is, therefore, advisable
+                          affects your credit score. It is, therefore, advisable
                           that you authorize the lender/broker to run your
                           credit report only after you have chosen to apply for
                           a loan through them.
@@ -434,7 +434,7 @@ export const LoanProcess = () => {
                       <li>
                         Do not make any major purchases until your loan is
                         closed. Purchases cause your debts to increase and might
-                        have an adverse affect on your current application.
+                        have an adverse effect on your current application.
                       </li>
                       <li>
                         Do not go out of town around your loan's closing date.
@@ -469,7 +469,7 @@ export const LoanProcess = () => {
                   <p>
                     There are also several fees associated with obtaining a
                     mortgage and transferring property ownership which you will
-                    be expected to pay at closing. Bring a cashiers check for
+                    be expected to pay at closing. Bring a cashier's check for
                     the down payment and closing costs if required. Personal
                     checks are normally not accepted. You also will need to show
                     your homeowner's insurance policy, and any other

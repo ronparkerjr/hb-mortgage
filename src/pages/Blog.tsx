@@ -155,8 +155,8 @@ export const Blog = () => {
               Have Questions About an Article or Your Situation?
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Contact our Scarborough team directly to discuss home financing in
-              Maine and New Hampshire.
+              Contact our Saco team directly to discuss home financing in Maine
+              and New Hampshire.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button asChild variant="cta" size="lg">

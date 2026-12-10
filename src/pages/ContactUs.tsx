@@ -27,15 +27,15 @@ const ContactUs = () => {
     <>
       {/* ===================== PAGE HERO ===================== */}
       <CompactHero
-        eyebrow="Scarborough, Maine"
+        eyebrow="Saco, Maine"
         title="Let's Talk About Your Next Step"
         subtitle="Reach the HB Mortgage Group team by phone, email, or the inquiry form below. We serve homebuyers and homeowners across Maine & New Hampshire — and we're glad to start with your questions."
         bgImage={heroImg}
         bgAlt="A welcoming reception desk and office phone at HB Mortgage Group in Saco, Maine"
         meta={{
-          title: "Contact Us — Scarborough, Maine Mortgage Team",
+          title: "Contact Us — Saco, Maine Mortgage Team",
           description:
-            "Contact Home Base Mortgage Group in Scarborough, ME. Call (207) 215-5071, email, or send an inquiry. Residential mortgages in Maine and New Hampshire — start with your questions.",
+            "Contact Home Base Mortgage Group in Saco, ME. Call (207) 215-5071, email, or send an inquiry. Residential mortgages in Maine and New Hampshire — start with your questions.",
           path: "/contact-us",
         }}
         primaryCta={{ label: company.phone, to: company.phoneHref }}
@@ -51,8 +51,8 @@ const ContactUs = () => {
             <h2 className="mt-3 h2">Contact Information</h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
               Prefer to reach out directly? Here&rsquo;s how to connect with our
-              Scarborough office. We&rsquo;ll help you understand the right next
-              move &mdash; no pressure.
+              Saco office. We&rsquo;ll help you understand the right next move
+              &mdash; no pressure.
             </p>
 
             <div className="mt-7 space-y-4">

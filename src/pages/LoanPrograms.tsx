@@ -316,8 +316,8 @@ export const LoanPrograms = () => {
               Get your mortgage questions answered today!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Contact our team in Scarborough, Maine to discuss loan programs,
-              get payment estimates, or begin your path toward homeownership.
+              Contact our team in Saco, Maine to discuss loan programs, get
+              payment estimates, or begin your path toward homeownership.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button asChild variant="cta" size="lg">
