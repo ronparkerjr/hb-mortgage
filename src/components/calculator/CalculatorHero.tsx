@@ -32,7 +32,7 @@ export const CalculatorHero = () => (
         </span>
 
         <h1 className="mt-4 font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-          Mortgage Calculators
+          Mortgage calculators
         </h1>
 
         <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">

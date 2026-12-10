@@ -7,7 +7,7 @@ import { company, APPLY_URL } from "@/lib/nav";
 export const CalculatorCta = () => (
   <section className="section bg-primary text-primary-foreground">
     <div className="container-hb text-center">
-      <h2 className="h2 text-primary-foreground">Ready for Exact Numbers?</h2>
+      <h2 className="h2 text-primary-foreground">Ready for exact numbers?</h2>
       <p className="mt-3 max-w-xl mx-auto text-lg text-primary-foreground/85">
         Let&rsquo;s walk through your property, budget, and financing options
         together &mdash; with zero pressure.

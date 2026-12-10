@@ -37,7 +37,7 @@ export const FaqSection = () => {
       <div className="container-hb grid grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
         <div>
           <span className="eyebrow">Common Questions</span>
-          <h2 className="mt-3 h2">Answers Before You Ask</h2>
+          <h2 className="mt-3 h2">Answers before you ask</h2>
           <p className="mt-4 lead">
             Straight answers to the questions we hear most. Have one that
             isn&rsquo;t here? We&rsquo;re happy to talk it through.

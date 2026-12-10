@@ -222,7 +222,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
             Verified Client Feedback
           </div>
 
-          <h2 className="mt-4 h2">What Our Clients Say on Google</h2>
+          <h2 className="mt-4 h2">What our clients say on Google</h2>
 
           <p className="mt-3 lead">
             Real feedback from local Maine and New Hampshire buyers and

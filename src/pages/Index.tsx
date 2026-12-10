@@ -175,7 +175,7 @@ const Index = () => {
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                 <Home className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 h3">Buy a Home</h3>
+              <h3 className="mt-5 h3">Buy a home</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
                 Prequalification guidance, payment estimates, and loan programs
                 for purchases in Maine and New Hampshire.
@@ -197,7 +197,7 @@ const Index = () => {
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent transition-colors group-hover:bg-accent group-hover:text-accent-foreground">
                 <RefreshCw className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 h3">Refinance My Home</h3>
+              <h3 className="mt-5 h3">Refinance my home</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
                 Compare refinancing options, rates, and closing costs to see
                 what makes sense for your situation.
@@ -219,7 +219,7 @@ const Index = () => {
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cta/10 text-cta transition-colors group-hover:bg-cta group-hover:text-cta-foreground">
                 <HelpCircle className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 h3">Explore Home Equity Options</h3>
+              <h3 className="mt-5 h3">Explore home equity options</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
                 Curious about tapping your home&rsquo;s equity? Let&rsquo;s talk
                 through what may be available for your situation.
@@ -273,7 +273,7 @@ const Index = () => {
           {/* Copy column */}
           <div className="order-1 lg:order-2">
             <span className="eyebrow">Personal Guidance</span>
-            <h2 className="mt-3 h2">From First Question to Closing</h2>
+            <h2 className="mt-3 h2">From first question to closing</h2>
             <p className="mt-4 lead">
               You won&rsquo;t be handed off to an unfamiliar bank contact. The
               HB team stays with you through every step &mdash; answering
@@ -343,7 +343,7 @@ const Index = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">How It Works</span>
-            <h2 className="mt-3 h2">A Clear Path Forward</h2>
+            <h2 className="mt-3 h2">A clear path forward</h2>
             <p className="mt-3 lead">
               Three straightforward steps &mdash; no pressure, no jargon. We
               start with your questions and help you understand the next move.

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Menu, Phone, X, ChevronDown, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -200,7 +200,6 @@ function MobileAccordion() {
 
 export const Header = () => {
   const [open, setOpen] = useState(false);
-  const location = useLocation();
 
   return (
     <header className="sticky top-0 z-50 w-full">

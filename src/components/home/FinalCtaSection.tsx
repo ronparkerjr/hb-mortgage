@@ -23,7 +23,7 @@ export const FinalCtaSection = () => {
           />
           <div className="relative mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Let&rsquo;s Find Your Next Step Home
+              Let&rsquo;s find your next step home
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Whether you&rsquo;re ready to apply or just have a few questions,

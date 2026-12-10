@@ -23,7 +23,7 @@ export const LoanProgramsSection = () => {
       <div className="container-hb">
         <div className="mx-auto max-w-2xl text-center">
           <span className="eyebrow">Loan Programs</span>
-          <h2 className="mt-3 h2">Financing That Fits Your Situation</h2>
+          <h2 className="mt-3 h2">Financing that fits your situation</h2>
           <p className="mt-3 lead">
             We&rsquo;ll help you understand which programs make sense for your
             goals &mdash; then compare the details together.
@@ -68,7 +68,7 @@ export const LoanProgramsSection = () => {
             </div>
             <div>
               <h3 className="font-display text-lg font-bold text-foreground">
-                First-Time Homebuyer Guidance
+                First-time homebuyer guidance
               </h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                 New to this? We start with your questions and walk through the
@@ -89,7 +89,7 @@ export const LoanProgramsSection = () => {
           <div className="surface-card flex items-center justify-between gap-4 p-6">
             <div>
               <h3 className="font-display text-lg font-bold text-foreground">
-                See All Loan Programs
+                See all loan programs
               </h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                 Conventional, FHA, VA, and alternative residential financing
