@@ -60,8 +60,8 @@ export const MortgageBasics = () => {
   return (
     <>
       <CompactHero
-        eyebrow="Mortgage Basics"
-        title="Jump in and Get an Overview of Common Mortgage Terms"
+        eyebrow="Mortgage basics"
+        title="Jump in and get an overview of common mortgage terms"
         subtitle="Demystifying the language of real estate financing so you feel fully informed and confident at every turn."
         bgImage={HERO_IMG}
         bgAlt="Open book and reading glasses with a house figurine, educational concept"
@@ -78,8 +78,8 @@ export const MortgageBasics = () => {
       <section className="section bg-secondary/30">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Knowledge Center</span>
-            <h2 className="mt-3 h2">Mortgage Basics Topics</h2>
+            <span className="eyebrow">Knowledge center</span>
+            <h2 className="mt-3 h2">Mortgage basics topics</h2>
             <p className="mt-3 lead">
               Click any card to discuss that topic directly with our local
               mortgage advisors.
@@ -136,7 +136,7 @@ export const MortgageBasics = () => {
         <div className="container-hb text-center">
           <div className="mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Get Your Mortgage Questions Answered Today!
+              Get your mortgage questions answered today!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Contact our Scarborough team for plain-English advice and clear

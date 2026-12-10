@@ -26,8 +26,8 @@ export const LoanProcess = () => {
   return (
     <>
       <CompactHero
-        eyebrow="Step-by-Step Roadmap"
-        title="The Mortgage Loan Process"
+        eyebrow="Step-by-step roadmap"
+        title="The mortgage loan process"
         subtitle="From your initial calculation of buying power to your final closing day, we walk with you through every stage so there are no surprises."
         bgImage={HERO_IMG}
         bgAlt="Checklist and house key on a desk representing the loan process"
@@ -44,8 +44,8 @@ export const LoanProcess = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-4xl">
             <div className="text-center">
-              <span className="eyebrow">5 Clear Steps</span>
-              <h2 className="mt-3 h2">Your Roadmap to Homeownership</h2>
+              <span className="eyebrow">5 clear steps</span>
+              <h2 className="mt-3 h2">Your roadmap to homeownership</h2>
               <p className="mt-3 lead">
                 Understand every stage of your mortgage journey from initial
                 calculations to closing day.
@@ -60,7 +60,7 @@ export const LoanProcess = () => {
                     1
                   </span>
                   <h3 className="font-display text-2xl font-bold text-foreground">
-                    Step 1: Find Out How Much You Can Borrow
+                    Step 1: Find out how much you can borrow
                   </h3>
                 </div>
 
@@ -96,7 +96,7 @@ export const LoanProcess = () => {
 
                   <div className="border-t border-border pt-6">
                     <h4 className="font-display font-bold text-lg text-foreground mb-4">
-                      More on Pre-Qualification
+                      More on pre-qualification
                     </h4>
 
                     <div className="space-y-6">
@@ -192,7 +192,7 @@ export const LoanProcess = () => {
                     2
                   </span>
                   <h3 className="font-display text-2xl font-bold text-foreground">
-                    Step 2: Select The Right Loan Program
+                    Step 2: Select the right loan program
                   </h3>
                 </div>
 
@@ -303,7 +303,7 @@ export const LoanProcess = () => {
                     3
                   </span>
                   <h3 className="font-display text-2xl font-bold text-foreground">
-                    Step 3: Apply For A Loan
+                    Step 3: Apply for a loan
                   </h3>
                 </div>
 
@@ -318,7 +318,7 @@ export const LoanProcess = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Click To Apply For A Loan
+                      Click to apply for a loan
                       <ArrowRight className="h-4 w-4 ml-2" aria-hidden="true" />
                     </a>
                   </Button>
@@ -332,7 +332,7 @@ export const LoanProcess = () => {
                     4
                   </span>
                   <h3 className="font-display text-2xl font-bold text-foreground">
-                    Step 4: Begin Loan Processing
+                    Step 4: Begin loan processing
                   </h3>
                 </div>
 
@@ -453,7 +453,7 @@ export const LoanProcess = () => {
                     5
                   </span>
                   <h3 className="font-display text-2xl font-bold text-foreground">
-                    Step 5: Close Your Loan
+                    Step 5: Close your loan
                   </h3>
                 </div>
 

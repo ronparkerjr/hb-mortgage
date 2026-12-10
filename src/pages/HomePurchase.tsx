@@ -38,8 +38,8 @@ const HomePurchase = () => {
     <>
       {/* ===================== PAGE HERO ===================== */}
       <CompactHero
-        eyebrow="Buying a Home"
-        title="Make Your Next Move With a Clear Mortgage Plan"
+        eyebrow="Buying a home"
+        title="Make your next move with a clear mortgage plan"
         subtitle="Whether it's your first home or your next one, HB starts with your goals and payment expectations — then helps you understand the right next steps. You work directly with our team from first conversation through closing."
         bgImage={heroImg}
         bgAlt="House keys resting on a kitchen counter for a new homeowner"
@@ -57,8 +57,8 @@ const HomePurchase = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Why Buyers Choose HB</span>
-            <h2 className="mt-3 h2">A Mortgage Plan Built Around Your Goals</h2>
+            <span className="eyebrow">Why buyers choose HB</span>
+            <h2 className="mt-3 h2">A mortgage plan built around your goals</h2>
             <p className="mt-3 lead">
               We don&rsquo;t start with an application. We start with what
               you&rsquo;re trying to accomplish &mdash; then map out the
@@ -107,8 +107,8 @@ const HomePurchase = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">How It Works</span>
-            <h2 className="mt-3 h2">Your Path to Purchase</h2>
+            <span className="eyebrow">How it works</span>
+            <h2 className="mt-3 h2">Your path to purchase</h2>
             <p className="mt-3 lead">
               Three straightforward steps. We move at your pace and explain each
               one as we go.
@@ -185,8 +185,8 @@ const HomePurchase = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Loan Programs</span>
-            <h2 className="mt-3 h2">Financing That Fits Your Purchase</h2>
+            <span className="eyebrow">Loan programs</span>
+            <h2 className="mt-3 h2">Financing that fits your purchase</h2>
             <p className="mt-3 lead">
               We&rsquo;ll help you understand which programs make sense &mdash;
               then compare the details together.
@@ -238,7 +238,7 @@ const HomePurchase = () => {
               </div>
               <div>
                 <h3 className="font-display text-lg font-bold text-foreground">
-                  First-Time Homebuyer Guidance
+                  First-time homebuyer guidance
                 </h3>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   New to this? We start with your questions and walk through the
@@ -259,7 +259,7 @@ const HomePurchase = () => {
             <div className="surface-card flex items-center justify-between gap-4 p-6">
               <div>
                 <h3 className="font-display text-lg font-bold text-foreground">
-                  See All Loan Programs
+                  See all loan programs
                 </h3>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   Conventional, FHA, VA, and alternative residential financing
@@ -306,8 +306,8 @@ const HomePurchase = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb grid grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
           <div>
-            <span className="eyebrow">Common Questions</span>
-            <h2 className="mt-3 h2">Buying a Home, Answered</h2>
+            <span className="eyebrow">Common questions</span>
+            <h2 className="mt-3 h2">Buying a home, answered</h2>
             <p className="mt-4 lead">
               Straight answers to the questions buyers ask most. Have one that
               isn&rsquo;t here? We&rsquo;re happy to talk it through.
@@ -372,7 +372,7 @@ const HomePurchase = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Ready to Take the Next Step?
+                Ready to take the next step?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
                 Whether you&rsquo;re ready to apply or just have a few

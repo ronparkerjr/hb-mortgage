@@ -44,7 +44,7 @@ const HomeRefinance = () => {
       {/* ===================== PAGE HERO ===================== */}
       <CompactHero
         eyebrow="Refinance"
-        title="See Whether Refinancing Fits Your Goals"
+        title="See whether refinancing fits your goals"
         subtitle="Refinancing can change your payment, your term, or your overall financing — but a lower monthly payment doesn't always mean lower lifetime cost. We'll help you compare the real trade-offs so you can decide what makes sense for your home and your plans."
         bgImage={heroImg}
         bgAlt="Mortgage refinance documents, pen, and calculator on a clean desk"
@@ -62,8 +62,8 @@ const HomeRefinance = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Why Refinance?</span>
-            <h2 className="mt-3 h2">Common Reasons Homeowners Refinance</h2>
+            <span className="eyebrow">Why refinance?</span>
+            <h2 className="mt-3 h2">Common reasons homeowners refinance</h2>
             <p className="mt-3 lead">
               Refinancing replaces your current mortgage with a new one. The
               right reason depends on your goals &mdash; not on a rate alone.
@@ -158,8 +158,8 @@ const HomeRefinance = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Why Homeowners Choose HB</span>
-            <h2 className="mt-3 h2">A Refinance Review Built Around You</h2>
+            <span className="eyebrow">Why homeowners choose HB</span>
+            <h2 className="mt-3 h2">A refinance review built around you</h2>
             <p className="mt-3 lead">
               We don&rsquo;t push a refinance. We help you understand whether
               one makes sense &mdash; with the same team from first question to
@@ -208,8 +208,8 @@ const HomeRefinance = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">How It Works</span>
-            <h2 className="mt-3 h2">Your Refinance Review</h2>
+            <span className="eyebrow">How it works</span>
+            <h2 className="mt-3 h2">Your refinance review</h2>
             <p className="mt-3 lead">
               Three straightforward steps. <br />
               We move at your pace and explain each one as we go.
@@ -310,8 +310,8 @@ const HomeRefinance = () => {
       <section className="section">
         <div className="container-hb grid grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
           <div>
-            <span className="eyebrow">Common Questions</span>
-            <h2 className="mt-3 h2">Refinancing, Answered</h2>
+            <span className="eyebrow">Common questions</span>
+            <h2 className="mt-3 h2">Refinancing, answered</h2>
             <p className="mt-4 lead">
               Straight answers to the questions homeowners ask most. Have one
               that isn&rsquo;t here? We&rsquo;re happy to talk it through.
@@ -366,8 +366,8 @@ const HomeRefinance = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Related Resources</span>
-            <h2 className="mt-3 h2">Tools to Help You Decide</h2>
+            <span className="eyebrow">Related resources</span>
+            <h2 className="mt-3 h2">Tools to help you decide</h2>
             <p className="mt-3 lead">
               Explore the numbers and concepts before you talk with our team.
             </p>
@@ -454,7 +454,7 @@ const HomeRefinance = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Ready to Compare Your Options?
+                Ready to compare your options?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
                 Whether you&rsquo;re ready to move forward or just exploring,

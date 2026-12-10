@@ -23,8 +23,8 @@ export const LoanPrograms = () => {
   return (
     <>
       <CompactHero
-        eyebrow="Loan Programs"
-        title="Which Mortgage is Right for You?"
+        eyebrow="Loan programs"
+        title="Which mortgage is right for you?"
         subtitle="There are a number of different types of home loans available to you, and it can pay to familiarize yourself with them. Luckily we're here to help you choose the best type of home loan for your needs."
         bgImage={HERO_IMG}
         bgAlt="A row of New England style homes on a tree-lined autumn street"
@@ -40,8 +40,8 @@ export const LoanPrograms = () => {
       <section className="section bg-primary/5">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Rate Structures</span>
-            <h2 className="mt-3 h2">Mortgage Rate Options</h2>
+            <span className="eyebrow">Rate structures</span>
+            <h2 className="mt-3 h2">Mortgage rate options</h2>
             <p className="mt-3 lead">
               Understand how your interest rate and monthly payments are
               structured over the life of your loan.
@@ -103,8 +103,8 @@ export const LoanPrograms = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Program Choices</span>
-            <h2 className="mt-3 h2">Loan Program Options</h2>
+            <span className="eyebrow">Program choices</span>
+            <h2 className="mt-3 h2">Loan program options</h2>
             <p className="mt-3 lead">
               Explore standard conforming, government-backed, and high-balance
               loan programs available.
@@ -313,7 +313,7 @@ export const LoanPrograms = () => {
         <div className="container-hb text-center">
           <div className="mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Get Your Mortgage Questions Answered Today!
+              Get your mortgage questions answered today!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Contact our team in Scarborough, Maine to discuss loan programs,
