@@ -33,7 +33,7 @@ const Monogram = ({
       <img
         src={member.photo}
         alt={`${member.name}, ${member.role}`}
-        className={cn("h-full w-full object-cover", className)}
+        className={cn("h-full w-full object-cover object-top", className)}
         loading="lazy"
       />
     );
@@ -183,7 +183,7 @@ const MeetTheTeam = () => {
                 key={member.name}
                 className="surface-card flex flex-col overflow-hidden"
               >
-                <div className="aspect-[4/3] w-full">
+                <div className="aspect-[4/5] w-full overflow-hidden bg-primary/10">
                   <Monogram member={member} initialsClassName="text-6xl" />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
@@ -234,6 +234,20 @@ const MeetTheTeam = () => {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* ===================== COMMUNITY BANNER ===================== */}
+      <section className="section pb-0">
+        <div className="container-hb">
+          <div className="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-md">
+            <img
+              src="https://vibe.filesafe.space/1788700173943534517/attachments/531ac1de-3371-46f6-a20d-c9309c092b1c.jpg"
+              alt="Home Base Mortgage Group serving Maine and New Hampshire communities"
+              className="h-auto w-full object-cover"
+              loading="lazy"
+            />
           </div>
         </div>
       </section>

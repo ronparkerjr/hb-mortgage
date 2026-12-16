@@ -29,6 +29,9 @@ export const team: TeamMember[] = [
     name: "Ian Bushover",
     role: "Owner",
     bio: "Ian leads Home Base Mortgage Group and works directly with buyers and homeowners across Maine and New Hampshire — from the first conversation through the closing table.",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/9587a938-5640-4685-9b1b-0527a3d42ebc.jpg",
+    nmls: "324863",
     email: "ian@hbmortgagegroup.com",
     phone: "207-215-5071",
     featured: true,
@@ -36,18 +39,23 @@ export const team: TeamMember[] = [
   {
     name: "Elliott Colby",
     role: "Loan Officer",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/427ef0e9-a9b7-461d-b8df-03301e2c8858.jpg",
+    nmls: "1673525",
     email: "elliott@hbmortgagegroup.com",
     phone: "207-504-6215",
   },
   {
     name: "Aldi Guzja",
     role: "Loan Officer",
+    nmls: "1680018",
     email: "aldi@hbmortgagegroup.com",
     phone: "207-615-9367",
   },
   {
     name: "Jacob Auger",
     role: "Loan Officer",
+    nmls: "2174751",
     email: "jacob@hbmortgagegroup.com",
     phone: "207-205-0247",
   },
