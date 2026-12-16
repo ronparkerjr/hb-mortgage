@@ -241,14 +241,20 @@ const MeetTheTeam = () => {
       {/* ===================== COMMUNITY BANNER ===================== */}
       <section className="section pb-0">
         <div className="container-hb">
-          <div className="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-md">
+          <a
+            href={APPLY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Start your online application with Home Base Mortgage Group (opens in a new tab)"
+            className="group block overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-md transition-shadow hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+          >
             <img
               src="https://vibe.filesafe.space/1788700173943534517/attachments/531ac1de-3371-46f6-a20d-c9309c092b1c.jpg"
-              alt="Home Base Mortgage Group serving Maine and New Hampshire communities"
-              className="h-auto w-full object-cover"
+              alt="Apply online with Home Base Mortgage Group — serving Maine and New Hampshire communities"
+              className="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-[1.01]"
               loading="lazy"
             />
-          </div>
+          </a>
         </div>
       </section>
 
