@@ -217,8 +217,8 @@ export const LoanPrograms = () => {
                 body: "Home Equity Lines of Credit let you borrow against your equity as needed, with flexible draws and a revolving line.",
               },
               {
-                title: "HELOANS",
-                body: "Home Equity Loans provide a lump sum up front with a fixed rate and predictable payments — a steady way to tap your equity.",
+                title: "HELOANs",
+                body: "Home equity loans (HELOANs) provide a lump sum up front with a fixed rate and predictable payments — a steady way to tap your equity.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">

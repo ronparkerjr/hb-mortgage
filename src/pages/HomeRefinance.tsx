@@ -129,8 +129,8 @@ const HomeRefinance = () => {
                 body: "A home equity line of credit lets you borrow against your equity as needed, with flexible draws and a revolving credit line.",
               },
               {
-                title: "HELOANS",
-                body: "A home equity loan gives you a lump sum up front with a fixed rate and predictable monthly payments — a steady way to tap your equity.",
+                title: "HELOANs",
+                body: "A home equity loan (HELOAN) gives you a lump sum up front with a fixed rate and predictable monthly payments — a steady way to tap your equity.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
