@@ -4,6 +4,7 @@ import {
   FileText,
   MapPin,
   Star,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 
@@ -68,6 +69,12 @@ export const primaryNav: NavTop[] = [
           icon: RefreshCw,
         },
         {
+          label: "Meet the Team",
+          to: "/meet-the-team",
+          description: "The people who work on your loan.",
+          icon: Users,
+        },
+        {
           label: "Our Reviews",
           to: "/#client-reviews",
           description: "Verified client feedback from Google.",
@@ -107,6 +114,7 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
     title: "Resources",
     links: [
       { label: "Loan Process", to: "/loan-process" },
+      { label: "Meet the Team", to: "/meet-the-team" },
       { label: "Our Reviews", to: "/#client-reviews" },
       {
         label: "Leave a Review",

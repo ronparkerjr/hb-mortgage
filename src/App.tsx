@@ -9,6 +9,7 @@ import Index from "./pages/Index";
 import HomePurchase from "./pages/HomePurchase";
 import HomeRefinance from "./pages/HomeRefinance";
 import AboutUs from "./pages/AboutUs";
+import MeetTheTeam from "./pages/MeetTheTeam";
 import LoanPrograms from "./pages/LoanPrograms";
 import MortgageCalculators from "./pages/MortgageCalculators";
 import ContactUs from "./pages/ContactUs";
@@ -80,6 +81,7 @@ const App = () => (
             <Route path="/faq" element={<Faq />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/about-us" element={<AboutUs />} />
+            <Route path="/meet-the-team" element={<MeetTheTeam />} />
             <Route path="/contact-us" element={<ContactUs />} />
             <Route
               path="/select-loan-officer"
