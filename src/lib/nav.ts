@@ -5,6 +5,7 @@ import {
   MapPin,
   Star,
   Users,
+  Upload,
   type LucideIcon,
 } from "lucide-react";
 
@@ -75,6 +76,12 @@ export const primaryNav: NavTop[] = [
           icon: RefreshCw,
         },
         {
+          label: "Uploads",
+          to: "/uploads",
+          description: "Send documents securely through your application.",
+          icon: Upload,
+        },
+        {
           label: "Our Reviews",
           to: "/#client-reviews",
           description: "Verified client feedback from Google.",
@@ -114,6 +121,7 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
     title: "Resources",
     links: [
       { label: "Loan Process", to: "/loan-process" },
+      { label: "Uploads", to: "/uploads" },
       { label: "Meet the Team", to: "/meet-the-team" },
       { label: "Our Reviews", to: "/#client-reviews" },
       {

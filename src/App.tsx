@@ -15,6 +15,7 @@ import MortgageCalculators from "./pages/MortgageCalculators";
 import ContactUs from "./pages/ContactUs";
 import PersonalizedQuote from "./pages/PersonalizedQuote";
 import LoanProcess from "./pages/LoanProcess";
+import Uploads from "./pages/Uploads";
 import MortgageBasics from "./pages/MortgageBasics";
 import OnlineForms from "./pages/OnlineForms";
 import Faq from "./pages/Faq";
@@ -76,6 +77,7 @@ const App = () => (
               element={<MortgageCalculators />}
             />
             <Route path="/loan-process" element={<LoanProcess />} />
+            <Route path="/uploads" element={<Uploads />} />
             <Route path="/mortgage-basics" element={<MortgageBasics />} />
             <Route path="/online-forms" element={<OnlineForms />} />
             <Route path="/faq" element={<Faq />} />

@@ -14,6 +14,7 @@
   <url><loc>/loan-programs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>/mortgage-calculators</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>/loan-process</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>/uploads</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>/mortgage-basics</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>/online-forms</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>/faq</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
