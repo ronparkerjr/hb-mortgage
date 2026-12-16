@@ -20,22 +20,56 @@ export interface TeamMember {
 /**
  * HB Mortgage Group team roster.
  *
- * Only team members confirmed by the client are listed here. Additional
- * employees (names, titles, bios, and headshots) can be appended to this
- * array — the page layout adapts automatically.
+ * Names, titles, emails, and direct phone numbers are supplied by the client.
+ * Headshots are still pending — each card falls back to a gold monogram tile
+ * until a `photo` URL is added here.
  */
 export const team: TeamMember[] = [
   {
     name: "Ian Bushover",
-    role: "Owner & Mortgage Loan Originator",
+    role: "Owner",
     bio: "Ian leads Home Base Mortgage Group and works directly with buyers and homeowners across Maine and New Hampshire — from the first conversation through the closing table.",
-    email: company.email,
-    phone: company.phone,
+    email: "ian@hbmortgagegroup.com",
+    phone: "207-215-5071",
     featured: true,
   },
   {
+    name: "Elliott Colby",
+    role: "Loan Officer",
+    email: "elliott@hbmortgagegroup.com",
+    phone: "207-504-6215",
+  },
+  {
+    name: "Aldi Guzja",
+    role: "Loan Officer",
+    email: "aldi@hbmortgagegroup.com",
+    phone: "207-615-9367",
+  },
+  {
     name: "Jacob Auger",
-    role: "Mortgage Loan Originator",
-    bio: "Jacob works with homebuyers and real estate agents throughout Maine and New Hampshire, keeping communication clear and every deadline on track.",
+    role: "Loan Officer",
+    email: "jacob@hbmortgagegroup.com",
+    phone: "207-205-0247",
+  },
+  {
+    name: "Shyanne Williams",
+    role: "Loan Assistant",
+    email: "shy@hbmortgagegroup.com",
+    phone: "207-710-7144",
+  },
+  {
+    name: "Samuel Stevens",
+    role: "Loan Officer",
+    email: "sam@hbmortgagegroup.com",
+    phone: "207-522-6110",
+  },
+  {
+    name: "Darwin Joel Gulstrom",
+    role: "Loan Officer",
+    email: "joel@hbmortgagegroup.com",
+    phone: "207-468-0476",
   },
 ];
+
+/** Company contact details, re-exported for convenience. */
+export { company };

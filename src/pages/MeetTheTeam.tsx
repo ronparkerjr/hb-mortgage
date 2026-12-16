@@ -65,11 +65,17 @@ const Monogram = ({
   );
 };
 
+/** Build a dialable tel: link from a display phone number. */
+const telHref = (phone: string) => {
+  const digits = phone.replace(/\D/g, "");
+  return `tel:${digits.length === 10 ? `+1${digits}` : digits}`;
+};
+
 const ContactRow = ({ member }: { member: TeamMember }) => (
   <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
     {member.phone && (
       <a
-        href={`tel:${member.phone.replace(/[^\d+]/g, "")}`}
+        href={telHref(member.phone)}
         className="inline-flex items-center gap-2 font-medium text-primary transition-colors hover:underline"
       >
         <Phone className="h-4 w-4" aria-hidden="true" />
@@ -200,30 +206,34 @@ const MeetTheTeam = () => {
                 </div>
               </div>
             ))}
+          </div>
 
-            {/* Join-the-conversation card keeps the grid balanced */}
-            <div className="surface-card flex flex-col items-start justify-center bg-primary p-7 text-primary-foreground">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-foreground/10 text-accent">
+          {/* Not-sure-who-to-ask band, full width under the roster */}
+          <div className="mt-6 flex flex-col items-start gap-5 rounded-[var(--radius)] bg-primary p-7 text-primary-foreground sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-start gap-4">
+              <div className="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-primary-foreground/10 text-accent">
                 <Users className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h3 className="mt-5 h3 text-primary-foreground">
-                Not sure who to ask for?
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-primary-foreground/80">
-                Reach out and we&rsquo;ll point you to the right person on the
-                team &mdash; usually the same day.
-              </p>
-              <Button
-                asChild
-                variant="cta"
-                className="mt-6 border border-white"
-              >
-                <Link to="/contact-us">
-                  Contact the team
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </Button>
+              <div>
+                <h3 className="h3 text-primary-foreground">
+                  Not sure who to ask for?
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-primary-foreground/80">
+                  Reach out and we&rsquo;ll point you to the right person on the
+                  team &mdash; usually the same day.
+                </p>
+              </div>
             </div>
+            <Button
+              asChild
+              variant="cta"
+              className="flex-none border border-white"
+            >
+              <Link to="/contact-us">
+                Contact the team
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </Button>
           </div>
         </div>
       </section>
