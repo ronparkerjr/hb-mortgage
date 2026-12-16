@@ -1,10 +1,8 @@
 import {
-  Home,
   RefreshCw,
   FileText,
-  MapPin,
   Star,
-  Users,
+  Calculator,
   Upload,
   type LucideIcon,
 } from "lucide-react";
@@ -48,20 +46,14 @@ export const primaryNav: NavTop[] = [
     to: "/home-refinance",
   },
   {
-    label: "Mortgage calculators",
-    to: "/mortgage-calculators",
+    label: "Meet the Team",
+    to: "/meet-the-team",
   },
   {
     label: "Resources",
     group: {
       label: "Resources",
       children: [
-        {
-          label: "Meet the Team",
-          to: "/meet-the-team",
-          description: "The people who work on your loan.",
-          icon: Users,
-        },
         {
           label: "Loan programs",
           to: "/loan-programs",
@@ -74,6 +66,12 @@ export const primaryNav: NavTop[] = [
           to: "/loan-process",
           description: "What to expect from application to closing.",
           icon: RefreshCw,
+        },
+        {
+          label: "Mortgage calculators",
+          to: "/mortgage-calculators",
+          description: "Estimate payments, affordability, and equity.",
+          icon: Calculator,
         },
         {
           label: "Uploads",
@@ -90,7 +88,7 @@ export const primaryNav: NavTop[] = [
         {
           label: "Leave a Review",
           to: "#leave-a-review",
-          href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Scarborough+ME",
+          href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Saco+ME",
           description: "Share your experience on Google.",
           icon: Star,
         },
@@ -114,20 +112,19 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
       { label: "Home purchase", to: "/home-purchase" },
       { label: "Refinance", to: "/home-refinance" },
       { label: "Loan programs", to: "/loan-programs" },
-      { label: "Mortgage calculators", to: "/mortgage-calculators" },
     ],
   },
   {
     title: "Resources",
     links: [
       { label: "Loan process", to: "/loan-process" },
+      { label: "Mortgage calculators", to: "/mortgage-calculators" },
       { label: "Uploads", to: "/uploads" },
-      { label: "Meet the Team", to: "/meet-the-team" },
       { label: "Our reviews", to: "/#client-reviews" },
       {
         label: "Leave a Review",
         to: "#",
-        href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Scarborough+ME",
+        href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Saco+ME",
       },
     ],
   },
@@ -135,6 +132,7 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
     title: "About",
     links: [
       { label: "About us", to: "/about-us" },
+      { label: "Meet the Team", to: "/meet-the-team" },
       { label: "Contact", to: "/contact-us" },
     ],
   },

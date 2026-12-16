@@ -5,7 +5,6 @@ import {
   Lock,
   Sliders,
   Percent,
-  TrendingUp,
   CheckCircle2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -48,7 +47,7 @@ export const LoanPrograms = () => {
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
                 icon: Lock,
@@ -64,11 +63,6 @@ export const LoanPrograms = () => {
                 icon: Percent,
                 title: "Interest Only",
                 body: "Interest-only mortgages are home loans in which borrowers make monthly payments solely toward the interest accruing on the loan, rather than the principal, for a specified initial period.",
-              },
-              {
-                icon: TrendingUp,
-                title: "Graduated Payments",
-                body: "Graduated Payment Mortgages are loans in which mortgage payments increase annually for a predetermined period of time (e.g. five or ten years) before leveling off.",
               },
             ].map(({ icon: Icon, title, body }) => (
               <div
@@ -268,7 +262,7 @@ export const LoanPrograms = () => {
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 flex flex-wrap justify-center gap-6">
             {[
               {
                 title: "Licensed & accountable",
@@ -286,8 +280,15 @@ export const LoanPrograms = () => {
                 title: "Easier",
                 body: "One team, one application, one point of contact. We handle the coordination so you don’t start over with every lender.",
               },
+              {
+                title: "Technology",
+                body: "Electronic signatures and review, secure document uploads, and virtual closings — in many cases the entire mortgage process can be completed from the comfort of home.",
+              },
             ].map(({ title, body }) => (
-              <div key={title} className="surface-card flex flex-col p-6">
+              <div
+                key={title}
+                className="surface-card flex w-full flex-col p-6 md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
+              >
                 <h3
                   className="h3"
                   dangerouslySetInnerHTML={{ __html: title }}
