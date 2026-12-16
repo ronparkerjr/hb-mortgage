@@ -84,7 +84,7 @@ export const primaryNav: NavTop[] = [
         {
           label: "Our reviews",
           to: "/#client-reviews",
-          description: "Verified client feedback from Google.",
+          description: "Verified client feedback from Google and Zillow.",
           icon: Star,
         },
         {

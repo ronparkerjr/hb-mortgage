@@ -17,7 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { company, APPLY_URL } from "@/lib/nav";
 import { usePageMeta } from "@/hooks/usePageMeta";
-import { GoogleReviewsSection } from "@/components/GoogleReviewsSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { LoanProgramsSection } from "@/components/home/LoanProgramsSection";
 import { FaqSection } from "@/components/home/FaqSection";
 import { FinalCtaSection } from "@/components/home/FinalCtaSection";
@@ -151,8 +151,8 @@ const Index = () => {
         </div>
       </section>
 
-      {/* ===================== GOOGLE REVIEWS SECTION ===================== */}
-      <GoogleReviewsSection />
+      {/* ===================== CLIENT REVIEWS (GOOGLE + ZILLOW) ===================== */}
+      <ReviewsSection />
 
       {/* ===================== ACTION PATHS ===================== */}
       <section className="section">
