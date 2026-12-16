@@ -63,7 +63,7 @@ export const LoanPrograms = () => {
               {
                 icon: Percent,
                 title: "Interest Only",
-                body: "Interest only mortgages are home loans in which borrowers make monthly payments solely toward the interest accruing on the loan, rather than the principal, for a specified initial period.",
+                body: "Interest-only mortgages are home loans in which borrowers make monthly payments solely toward the interest accruing on the loan, rather than the principal, for a specified initial period.",
               },
               {
                 icon: TrendingUp,
@@ -116,7 +116,7 @@ export const LoanPrograms = () => {
               {
                 img: "https://d2vfmc14ehtaht.cloudfront.net/9550632135c787760e/f9865728293d2adda8df33ddc3c2eb405a46c974.png",
                 title: "Conventional Loans",
-                body: "A conventional loan is a type of loan that is not insured by the government. Conventional loans offer more flexibility and fewer restrictions for borrowers, especially those with good credit and steady income.",
+                body: "A conventional loan is a type of loan that is not insured by the government. Conventional loans offer more flexibility and fewer restrictions for borrowers, especially borrowers with good credit and steady income.",
               },
               {
                 img: "https://d2vfmc14ehtaht.cloudfront.net/images/blue-fha-loans.png?format=webp",
@@ -131,7 +131,7 @@ export const LoanPrograms = () => {
               {
                 img: "https://d2vfmc14ehtaht.cloudfront.net/9550632135c787760e/d7e29abaaa522a3c7583f56f6e250daf64b617f9.png",
                 title: "Jumbo Loans",
-                body: "A jumbo loan is a mortgage used to finance properties that exceed local conforming loan limits. Perfect for luxury home purchases or high-cost real estate markets.",
+                body: "A jumbo loan is a mortgage used to finance properties that exceed local conforming loan limits. It’s an option for luxury home purchases and high-cost real estate markets.",
               },
             ].map(({ img, title, body }) => (
               <div

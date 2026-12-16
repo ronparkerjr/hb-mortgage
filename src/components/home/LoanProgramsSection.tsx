@@ -35,17 +35,17 @@ export const LoanProgramsSection = () => {
             {
               icon: ShieldCheck,
               title: "Conventional",
-              body: "A flexible option for buyers with steady credit and income. We’ll walk through down payment and payment scenarios so you can compare with confidence.",
+              body: "A flexible option for buyers with steady income and good credit. We’ll walk through down payment and monthly payment scenarios so you can compare with confidence.",
             },
             {
               icon: Home,
               title: "FHA",
-              body: "Often a fit for buyers working with a smaller down payment or a shorter credit history. We’ll explain how it works and whether it suits your situation.",
+              body: "Often a good fit for buyers with a smaller down payment or a shorter credit history. We’ll explain how it works and whether it suits your situation.",
             },
             {
               icon: Users,
               title: "VA",
-              body: "For eligible service members, veterans, and qualified family members. We’ll help you understand your eligibility and how VA financing compares.",
+              body: "For eligible service members, veterans, and qualifying family members. We’ll help you confirm your eligibility and see how VA financing compares.",
             },
           ].map(({ icon: Icon, title, body }) => (
             <div key={title} className="surface-card flex flex-col p-7">
