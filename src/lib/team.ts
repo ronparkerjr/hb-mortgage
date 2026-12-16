@@ -48,6 +48,8 @@ export const team: TeamMember[] = [
   {
     name: "Aldi Guzja",
     role: "Loan Officer",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/61a01891-5e5a-4755-b918-8abc8c592044.jpg",
     nmls: "1680018",
     email: "aldi@hbmortgagegroup.com",
     phone: "207-615-9367",
@@ -55,6 +57,8 @@ export const team: TeamMember[] = [
   {
     name: "Jacob Auger",
     role: "Loan Officer",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/8867a1c4-4862-4d88-a9e5-eebc0f8f77a3.png",
     nmls: "2174751",
     email: "jacob@hbmortgagegroup.com",
     phone: "207-205-0247",
@@ -62,6 +66,8 @@ export const team: TeamMember[] = [
   {
     name: "Shyanne Williams",
     role: "Loan Assistant",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/d6707b2f-533f-46ce-b162-8d0a5b3df005.jpg",
     email: "shy@hbmortgagegroup.com",
     phone: "207-710-7144",
   },
@@ -74,6 +80,9 @@ export const team: TeamMember[] = [
   {
     name: "Darwin Joel Gulstrom",
     role: "Loan Officer",
+    photo:
+      "https://vibe.filesafe.space/1788700173943534517/attachments/7103de51-0a8d-4f43-9793-7adb5d07380e.jpg",
+    nmls: "2220180",
     email: "joel@hbmortgagegroup.com",
     phone: "207-468-0476",
   },
