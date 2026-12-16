@@ -56,6 +56,12 @@ export const primaryNav: NavTop[] = [
       label: "Resources",
       children: [
         {
+          label: "Meet the Team",
+          to: "/meet-the-team",
+          description: "The people who work on your loan.",
+          icon: Users,
+        },
+        {
           label: "Loan Programs",
           to: "/loan-programs",
           description:
@@ -67,12 +73,6 @@ export const primaryNav: NavTop[] = [
           to: "/loan-process",
           description: "What to expect from application to closing.",
           icon: RefreshCw,
-        },
-        {
-          label: "Meet the Team",
-          to: "/meet-the-team",
-          description: "The people who work on your loan.",
-          icon: Users,
         },
         {
           label: "Our Reviews",
