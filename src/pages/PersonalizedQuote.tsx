@@ -76,7 +76,12 @@ const PersonalizedQuote = () => {
                   {company.phone}
                 </a>
               </Button>
-              <Button asChild variant="onDarkOutline" size="lg">
+              <Button
+                asChild
+                variant="cta"
+                size="lg"
+                className="border border-white shadow-md hover:border-white"
+              >
                 <Link to="/mortgage-calculators">
                   Explore Payment Estimates
                 </Link>

@@ -127,7 +127,7 @@ export const CompactHero = ({
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <CtaLink cta={primaryCta} variant="cta" />
-            <CtaLink cta={secondaryCta} variant="onDarkOutline" />
+            <CtaLink cta={secondaryCta} variant="cta" />
           </div>
         </div>
       </div>
