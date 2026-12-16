@@ -149,7 +149,7 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({
             <span className="font-semibold text-foreground">
               Home Base Mortgage Group, LLC
             </span>{" "}
-            in Saco, ME — sourced from Google and Zillow.
+            in Biddeford, ME — sourced from Google and Zillow.
           </p>
           <p>
             {GOOGLE_REVIEWS.length} Google reviews ·{" "}

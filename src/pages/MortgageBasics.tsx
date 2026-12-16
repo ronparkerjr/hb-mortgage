@@ -139,7 +139,8 @@ export const MortgageBasics = () => {
               Get your mortgage questions answered today!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Contact our Saco team for plain-English advice and clear options.
+              Contact our Biddeford team for plain-English advice and clear
+              options.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button asChild variant="cta" size="lg">

@@ -88,7 +88,7 @@ export const primaryNav: NavTop[] = [
         {
           label: "Leave a Review",
           to: "#leave-a-review",
-          href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Saco+ME",
+          href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Biddeford+ME",
           description: "Share your experience on Google.",
           icon: Star,
         },
@@ -124,7 +124,7 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
       {
         label: "Leave a Review",
         to: "#",
-        href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Saco+ME",
+        href: "https://www.google.com/maps/search/?api=1&query=Home+Base+Mortgage+Group+Biddeford+ME",
       },
     ],
   },
@@ -158,7 +158,7 @@ export const company = {
   phoneHref: "tel:+12072155071",
   email: "ian@hbmortgagegroup.com",
   emailHref: "mailto:ian@hbmortgagegroup.com",
-  addressLines: ["4 Taylor Berry Lane", "Saco, ME 04072"],
+  addressLines: ["40 Main St., Suite 13-140", "Biddeford, ME 04005"],
   serviceArea: "Maine & New Hampshire",
   nmlsConsumerAccessUrl: "https://www.nmlsconsumeraccess.org/",
 } as const;

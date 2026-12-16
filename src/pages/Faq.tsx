@@ -694,7 +694,7 @@ export const Faq = () => {
               Have More Questions? We’re Here to Help!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Contact our team in Saco, Maine directly for personalized
+              Contact our team in Biddeford, Maine directly for personalized
               guidance.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

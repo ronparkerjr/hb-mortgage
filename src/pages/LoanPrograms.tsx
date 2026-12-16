@@ -317,7 +317,7 @@ export const LoanPrograms = () => {
               Get your mortgage questions answered today!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Contact our team in Saco, Maine to discuss loan programs, get
+              Contact our team in Biddeford, Maine to discuss loan programs, get
               payment estimates, or begin your path toward homeownership.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

@@ -28,11 +28,11 @@ const AboutUs = () => {
     <>
       {/* ===================== PAGE HERO ===================== */}
       <CompactHero
-        eyebrow="Based in Saco"
+        eyebrow="Based in Biddeford"
         title="A local mortgage team that stays with you"
         subtitle="Home Base Mortgage Group helps homebuyers and homeowners across Maine and New Hampshire. We work directly with you from your first question through closing — explaining your options, comparing the trade-offs, and keeping your transaction moving."
         bgImage={heroImg}
-        bgAlt="A welcoming modern HB Mortgage Group office interior in Saco, Maine"
+        bgAlt="A welcoming modern HB Mortgage Group office interior in Biddeford, Maine"
         meta={{
           title: "About Us — A local mortgage team that stays with you",
           description:
