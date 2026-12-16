@@ -100,7 +100,7 @@ export const MortgageCalculators = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Complete suite</span>
-            <h2 className="mt-2 h2">All mortgage calculators &amp; tools</h2>
+            <h2 className="mt-2 h2">All mortgage calculators & tools</h2>
             <p className="mt-3 lead">
               Explore specialized calculators for refinancing, home
               affordability, debt consolidation, and point comparisons.
@@ -150,7 +150,7 @@ export const MortgageCalculators = () => {
           <div className="rounded-[var(--radius)] border border-border bg-muted/30 p-6">
             <h4 className="text-sm font-bold text-foreground flex items-center gap-2">
               <Info className="h-4 w-4 text-primary" />
-              Calculator Disclaimer &amp; Disclosures
+              Calculator Disclaimer & Disclosures
             </h4>
             <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
               Information and interactive calculators are made available to you

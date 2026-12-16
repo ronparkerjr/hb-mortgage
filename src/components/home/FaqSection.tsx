@@ -39,8 +39,8 @@ export const FaqSection = () => {
           <span className="eyebrow">Common questions</span>
           <h2 className="mt-3 h2">Answers before you ask</h2>
           <p className="mt-4 lead">
-            Straight answers to the questions we hear most. Have one that
-            isn&rsquo;t here? We&rsquo;re happy to talk it through.
+            Straight answers to the questions we hear most. Have one that isn’t
+            here? We’re happy to talk it through.
           </p>
           <div className="mt-6">
             <Button asChild variant="quote">

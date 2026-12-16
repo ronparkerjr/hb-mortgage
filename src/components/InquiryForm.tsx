@@ -352,7 +352,7 @@ export const InquiryForm = ({
           {status === "submitting" ? (
             <>
               <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-              Sending&hellip;
+              Sending…
             </>
           ) : (
             <>
@@ -364,7 +364,7 @@ export const InquiryForm = ({
 
         <p className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
           <ShieldCheck className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
-          No SSNs or credit pulls &mdash; just a friendly conversation.
+          No SSNs or credit pulls — just a friendly conversation.
         </p>
       </form>
 

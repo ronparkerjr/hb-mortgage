@@ -114,7 +114,7 @@ export const CompactHero = ({
         <div className="max-w-3xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] backdrop-blur-sm">
             <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-            {eyebrow} &middot; {company.serviceArea}
+            {eyebrow} · {company.serviceArea}
           </span>
 
           <h1 className="mt-4 font-display text-3xl font-extrabold leading-[1.1] tracking-tight sm:text-4xl lg:text-[2.75rem]">

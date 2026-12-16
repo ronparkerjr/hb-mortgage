@@ -55,8 +55,7 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({
 
           <p className="mt-3 lead">
             Real feedback from Maine and New Hampshire buyers and homeowners who
-            worked directly with our team &mdash; collected on Google and
-            Zillow.
+            worked directly with our team — collected on Google and Zillow.
           </p>
         </div>
 
@@ -150,11 +149,11 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({
             <span className="font-semibold text-foreground">
               Home Base Mortgage Group, LLC
             </span>{" "}
-            in Saco, ME &mdash; sourced from Google and Zillow.
+            in Saco, ME — sourced from Google and Zillow.
           </p>
           <p>
-            {GOOGLE_REVIEWS.length} Google reviews &middot;{" "}
-            {REVIEW_SOURCES.zillow.reviewCount} Zillow reviews &middot;{" "}
+            {GOOGLE_REVIEWS.length} Google reviews ·{" "}
+            {REVIEW_SOURCES.zillow.reviewCount} Zillow reviews ·{" "}
             {ALL_REVIEWS.length} shown here
           </p>
         </div>

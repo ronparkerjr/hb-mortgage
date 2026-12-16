@@ -172,8 +172,8 @@ const MeetTheTeam = () => {
             <span className="eyebrow">Your team</span>
             <h2 className="mt-3 h2">People who know your file</h2>
             <p className="mt-3 lead">
-              Loan originators and support staff who work directly with you
-              &mdash; no handoff to someone you haven&rsquo;t met.
+              Loan originators and support staff who work directly with you — no
+              handoff to someone you haven’t met.
             </p>
           </div>
 
@@ -219,8 +219,8 @@ const MeetTheTeam = () => {
                   Not sure who to ask for?
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-primary-foreground/80">
-                  Reach out and we&rsquo;ll point you to the right person on the
-                  team &mdash; usually the same day.
+                  Reach out and we’ll point you to the right person on the team
+                  — usually the same day.
                 </p>
               </div>
             </div>
@@ -272,11 +272,11 @@ const MeetTheTeam = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Let&rsquo;s find your next step home
+                Let’s find your next step home
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
                 Have a question or ready to get started? Our team will help you
-                understand the right next move &mdash; no pressure.
+                understand the right next move — no pressure.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -292,7 +292,7 @@ const MeetTheTeam = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

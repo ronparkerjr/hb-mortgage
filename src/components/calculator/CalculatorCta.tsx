@@ -9,8 +9,8 @@ export const CalculatorCta = () => (
     <div className="container-hb text-center">
       <h2 className="h2 text-primary-foreground">Ready for exact numbers?</h2>
       <p className="mt-3 max-w-xl mx-auto text-lg text-primary-foreground/85">
-        Let&rsquo;s walk through your property, budget, and financing options
-        together &mdash; with zero pressure.
+        Let’s walk through your property, budget, and financing options together
+        — with zero pressure.
       </p>
       <div className="mt-8 flex flex-wrap justify-center items-center gap-3">
         <Button asChild variant="cta" size="lg">
@@ -26,7 +26,7 @@ export const CalculatorCta = () => (
         </Button>
       </div>
       <p className="mt-5 text-xs text-primary-foreground/70">
-        {company.legalName} &middot; NMLS #{company.nmls} &middot; Licensed in{" "}
+        {company.legalName} · NMLS #{company.nmls} · Licensed in{" "}
         {company.serviceArea}
       </p>
     </div>

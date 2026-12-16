@@ -66,7 +66,7 @@ const HomeRefinance = () => {
             <h2 className="mt-3 h2">Common reasons homeowners refinance</h2>
             <p className="mt-3 lead">
               Refinancing replaces your current mortgage with a new one. The
-              right reason depends on your goals &mdash; not on a rate alone.
+              right reason depends on your goals — not on a rate alone.
             </p>
           </div>
 
@@ -80,7 +80,7 @@ const HomeRefinance = () => {
               {
                 icon: Scale,
                 title: "Compare overall financing costs",
-                body: "We help you weigh the total cost of a new loan against your current one &mdash; including rate, term, and closing costs &mdash; so you see the full picture, not just the monthly number.",
+                body: "We help you weigh the total cost of a new loan against your current one — including rate, term, and closing costs — so you see the full picture, not just the monthly number.",
               },
               {
                 icon: Home,
@@ -109,20 +109,20 @@ const HomeRefinance = () => {
             <span className="eyebrow">Refinance options</span>
             <h2 className="mt-3 h2">Refinancing we help with</h2>
             <p className="mt-3 lead">
-              Whatever your goal, we&rsquo;ll compare the options that fit your
-              situation &mdash; and explain the trade-offs before you decide.
+              Whatever your goal, we’ll compare the options that fit your
+              situation — and explain the trade-offs before you decide.
             </p>
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                title: "Rate &amp; term refinances",
-                body: "Change your interest rate, your loan term, or both &mdash; to lower your payment, pay off your loan sooner, or move off an adjustable-rate mortgage.",
+                title: "Rate & term refinances",
+                body: "Change your interest rate, your loan term, or both — to lower your payment, pay off your loan sooner, or move off an adjustable-rate mortgage.",
               },
               {
                 title: "Cash-out refinances",
-                body: "Replace your current mortgage with a new loan for more than you owe and take the difference in cash &mdash; for improvements, debt consolidation, or other goals.",
+                body: "Replace your current mortgage with a new loan for more than you owe and take the difference in cash — for improvements, debt consolidation, or other goals.",
               },
               {
                 title: "HELOCs",
@@ -130,7 +130,7 @@ const HomeRefinance = () => {
               },
               {
                 title: "HELOANS",
-                body: "A home equity loan gives you a lump sum up front with a fixed rate and predictable monthly payments &mdash; a steady way to tap your equity.",
+                body: "A home equity loan gives you a lump sum up front with a fixed rate and predictable monthly payments — a steady way to tap your equity.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
@@ -148,8 +148,8 @@ const HomeRefinance = () => {
 
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground">
             Available programs and terms depend on your situation and the
-            lender&rsquo;s underwriting review. We&rsquo;ll confirm what&rsquo;s
-            available before you commit.
+            lender’s underwriting review. We’ll confirm what’s available before
+            you commit.
           </p>
         </div>
       </section>
@@ -161,9 +161,8 @@ const HomeRefinance = () => {
             <span className="eyebrow">Why homeowners choose HB</span>
             <h2 className="mt-3 h2">A refinance review built around you</h2>
             <p className="mt-3 lead">
-              We don&rsquo;t push a refinance. We help you understand whether
-              one makes sense &mdash; with the same team from first question to
-              closing.
+              We don’t push a refinance. We help you understand whether one
+              makes sense — with the same team from first question to closing.
             </p>
           </div>
 
@@ -172,7 +171,7 @@ const HomeRefinance = () => {
               {
                 icon: Users,
                 title: "Work with one team",
-                body: "You stay with the HB team throughout your refinance &mdash; no handoff to an unfamiliar contact.",
+                body: "You stay with the HB team throughout your refinance — no handoff to an unfamiliar contact.",
               },
               {
                 icon: ClipboardList,
@@ -226,12 +225,12 @@ const HomeRefinance = () => {
               {
                 step: "02",
                 title: "Understand your options",
-                body: "We compare available refinancing options, rates, and closing costs &mdash; and walk through the real trade-offs for your situation.",
+                body: "We compare available refinancing options, rates, and closing costs — and walk through the real trade-offs for your situation.",
               },
               {
                 step: "03",
                 title: "Move forward with support",
-                body: "If refinancing makes sense, HB helps coordinate the application, documentation, lender review, and closing process &mdash; staying involved throughout.",
+                body: "If refinancing makes sense, HB helps coordinate the application, documentation, lender review, and closing process — staying involved throughout.",
               },
             ].map(({ step, title, body }) => (
               <div
@@ -258,8 +257,8 @@ const HomeRefinance = () => {
             <p>
               A conversation helps you understand your options and next steps.
               Formal loan approval depends on lender underwriting review, and a
-              credit check is part of the application process when you&rsquo;re
-              ready to move forward.
+              credit check is part of the application process when you’re ready
+              to move forward.
             </p>
           </div>
         </div>
@@ -274,16 +273,14 @@ const HomeRefinance = () => {
                 <Lock className="h-7 w-7" aria-hidden="true" />
               </div>
               <div className="flex-1">
-                <h2 className="h3">
-                  Let&rsquo;s talk through your current loan
-                </h2>
+                <h2 className="h3">Let’s talk through your current loan</h2>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   The best first step is a conversation. Share your goals and
-                  questions, and we&rsquo;ll discuss your current loan details
-                  through a secure, private channel &mdash; not a public form.
-                  Please don&rsquo;t include sensitive documents or account
-                  numbers in an initial message; we&rsquo;ll guide you to a
-                  secure way to share anything needed.
+                  questions, and we’ll discuss your current loan details through
+                  a secure, private channel — not a public form. Please don’t
+                  include sensitive documents or account numbers in an initial
+                  message; we’ll guide you to a secure way to share anything
+                  needed.
                 </p>
               </div>
             </div>
@@ -314,7 +311,7 @@ const HomeRefinance = () => {
             <h2 className="mt-3 h2">Refinancing, answered</h2>
             <p className="mt-4 lead">
               Straight answers to the questions homeowners ask most. Have one
-              that isn&rsquo;t here? We&rsquo;re happy to talk it through.
+              that isn’t here? We’re happy to talk it through.
             </p>
             <div className="mt-6">
               <Button asChild variant="quote">
@@ -404,8 +401,8 @@ const HomeRefinance = () => {
               </div>
               <h3 className="mt-5 h3">Mortgage Basics</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                Plain-English guides to the concepts behind refinancing &mdash;
-                from equity to closing costs.
+                Plain-English guides to the concepts behind refinancing — from
+                equity to closing costs.
               </p>
               <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
                 Learn the basics
@@ -457,9 +454,8 @@ const HomeRefinance = () => {
                 Ready to compare your options?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-                Whether you&rsquo;re ready to move forward or just exploring,
-                we&rsquo;ll help you see whether refinancing fits your goals
-                &mdash; no pressure.
+                Whether you’re ready to move forward or just exploring, we’ll
+                help you see whether refinancing fits your goals — no pressure.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -476,7 +472,7 @@ const HomeRefinance = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

@@ -153,8 +153,8 @@ export const Faq = () => {
                     account points and other credit costs. The APR allows
                     homebuyers to compare different types of mortgages based on
                     the annual cost for each loan. The APR is designed to
-                    measure the &quot;true cost of a loan.&quot; It creates a
-                    level playing field for lenders. It prevents lenders from
+                    measure the "true cost of a loan." It creates a level
+                    playing field for lenders. It prevents lenders from
                     advertising a low rate and hiding fees.
                   </p>
                   <p>
@@ -227,9 +227,9 @@ export const Faq = () => {
                     to the day you close the transaction. If interest rates rise
                     sharply during the application process it can increase the
                     borrower's mortgage payment unexpectedly. Therefore, a
-                    lender can allow the borrower to &quot;lock-in&quot; the
-                    loan's interest rate guaranteeing that rate for a specified
-                    time period, often 30-60 days, sometimes for a fee.
+                    lender can allow the borrower to "lock-in" the loan's
+                    interest rate guaranteeing that rate for a specified time
+                    period, often 30-60 days, sometimes for a fee.
                   </p>
                 </AccordionContent>
               </AccordionItem>
@@ -291,7 +291,7 @@ export const Faq = () => {
                         Letter explaining any gaps in employment in the past 2
                         years
                       </li>
-                      <li>Work visa or green card (copy front &amp; back)</li>
+                      <li>Work visa or green card (copy front & back)</li>
                     </ul>
                     <p className="mt-2 font-medium">
                       If <strong>self-employed</strong> or receive{" "}
@@ -509,13 +509,13 @@ export const Faq = () => {
                     <li>
                       <strong>Have you applied for new credit recently?</strong>{" "}
                       Many scoring models consider whether you have applied for
-                      credit recently by looking at &quot;inquiries&quot; on
-                      your credit report when you apply for credit. If you have
-                      applied for too many new accounts recently, that may
-                      negatively affect your score. However, not all inquiries
-                      are counted. Inquiries by creditors who are monitoring
-                      your account or looking at credit reports to make
-                      &quot;prescreened&quot; credit offers are not counted.
+                      credit recently by looking at "inquiries" on your credit
+                      report when you apply for credit. If you have applied for
+                      too many new accounts recently, that may negatively affect
+                      your score. However, not all inquiries are counted.
+                      Inquiries by creditors who are monitoring your account or
+                      looking at credit reports to make "prescreened" credit
+                      offers are not counted.
                     </li>
                     <li>
                       <strong>
@@ -562,10 +562,10 @@ export const Faq = () => {
                     the property.
                   </p>
                   <p>
-                    The Appraisal is performed by an &quot;Appraiser&quot;
-                    typically a state-licensed professional who is trained to
-                    render expert opinions concerning property values, its
-                    location, amenities, and physical conditions.
+                    The Appraisal is performed by an "Appraiser" typically a
+                    state-licensed professional who is trained to render expert
+                    opinions concerning property values, its location,
+                    amenities, and physical conditions.
                   </p>
                 </AccordionContent>
               </AccordionItem>
@@ -646,7 +646,7 @@ export const Faq = () => {
                 <AccordionContent className="text-sm sm:text-base leading-relaxed text-muted-foreground pb-6 space-y-3">
                   <p>
                     The property is officially transferred from the seller to
-                    you at &quot;Closing&quot; or &quot;Funding&quot;.
+                    you at "Closing" or "Funding".
                   </p>
                   <p>
                     At closing, the ownership of the property is officially
@@ -667,9 +667,9 @@ export const Faq = () => {
                   </p>
                   <p>
                     Prior to closing you should have a final inspection, or
-                    &quot;walk-through&quot; to ensure requested repairs were
-                    performed, and items agreed to remain with the house are
-                    there such as drapes, lighting fixtures, etc.
+                    "walk-through" to ensure requested repairs were performed,
+                    and items agreed to remain with the house are there such as
+                    drapes, lighting fixtures, etc.
                   </p>
                   <p>
                     In most states the settlement is completed by a title or
@@ -691,7 +691,7 @@ export const Faq = () => {
         <div className="container-hb text-center">
           <div className="mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Have More Questions? We&rsquo;re Here to Help!
+              Have More Questions? We’re Here to Help!
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Contact our team in Saco, Maine directly for personalized

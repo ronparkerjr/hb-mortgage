@@ -100,7 +100,7 @@ export const Uploads = () => {
             <p className="mt-3 lead">
               Mortgage paperwork includes your Social Security number, income,
               and account details. That information belongs in a protected loan
-              file &mdash; not in an email thread.
+              file — not in an email thread.
             </p>
           </div>
 
@@ -200,7 +200,7 @@ export const Uploads = () => {
                 <a href={company.phoneHref} className="font-semibold underline">
                   {company.phone}
                 </a>{" "}
-                and we&rsquo;ll walk you through it.
+                and we’ll walk you through it.
               </p>
             </div>
           </div>
@@ -217,12 +217,12 @@ export const Uploads = () => {
             />
             <p>
               <strong className="text-foreground">
-                Please don&rsquo;t email sensitive documents.
+                Please don’t email sensitive documents.
               </strong>{" "}
               Standard email is not a secure way to send tax returns, pay stubs,
               bank statements, or anything showing your Social Security number.
-              Use the secure application portal instead &mdash; or call us and
-              we&rsquo;ll help you get your file uploaded safely.
+              Use the secure application portal instead — or call us and we’ll
+              help you get your file uploaded safely.
             </p>
           </div>
         </div>
@@ -237,8 +237,7 @@ export const Uploads = () => {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Start the secure application and upload everything in one place.
-              We&rsquo;ll confirm what we received and what&rsquo;s still
-              needed.
+              We’ll confirm what we received and what’s still needed.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Button
@@ -264,7 +263,7 @@ export const Uploads = () => {
               <Link to="/contact-us" className="font-semibold underline">
                 Send us a message
               </Link>{" "}
-              and we&rsquo;ll reply with next steps.
+              and we’ll reply with next steps.
             </p>
           </div>
         </div>

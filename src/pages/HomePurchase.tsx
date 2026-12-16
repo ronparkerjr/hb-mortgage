@@ -60,9 +60,8 @@ const HomePurchase = () => {
             <span className="eyebrow">Why buyers choose HB</span>
             <h2 className="mt-3 h2">A mortgage plan built around your goals</h2>
             <p className="mt-3 lead">
-              We don&rsquo;t start with an application. We start with what
-              you&rsquo;re trying to accomplish &mdash; then map out the
-              financing that fits.
+              We don’t start with an application. We start with what you’re
+              trying to accomplish — then map out the financing that fits.
             </p>
           </div>
 
@@ -71,7 +70,7 @@ const HomePurchase = () => {
               {
                 icon: Users,
                 title: "Work with one team",
-                body: "You stay with the HB team from your first question through closing &mdash; no handoff to an unfamiliar contact.",
+                body: "You stay with the HB team from your first question through closing — no handoff to an unfamiliar contact.",
               },
               {
                 icon: ClipboardList,
@@ -81,7 +80,7 @@ const HomePurchase = () => {
               {
                 icon: SlidersHorizontal,
                 title: "Options tailored to you",
-                body: "Financing shaped by your goals, property, budget, and timeline &mdash; not a one-size-fits-all script.",
+                body: "Financing shaped by your goals, property, budget, and timeline — not a one-size-fits-all script.",
               },
               {
                 icon: Handshake,
@@ -130,7 +129,7 @@ const HomePurchase = () => {
               {
                 step: "03",
                 title: "Move forward with support",
-                body: "HB helps coordinate the application, documentation, lender review, and closing process &mdash; staying involved throughout.",
+                body: "HB helps coordinate the application, documentation, lender review, and closing process — staying involved throughout.",
               },
             ].map(({ step, title, body }) => (
               <div
@@ -163,8 +162,8 @@ const HomePurchase = () => {
                   <span className="font-medium text-foreground">
                     Prequalification
                   </span>{" "}
-                  is an early, informal estimate based on the basics you share
-                  &mdash; helpful for setting expectations and a budget range.
+                  is an early, informal estimate based on the basics you share —
+                  helpful for setting expectations and a budget range.
                   <span className="font-medium text-foreground">
                     {" "}
                     Preapproval
@@ -188,8 +187,8 @@ const HomePurchase = () => {
             <span className="eyebrow">Loan programs</span>
             <h2 className="mt-3 h2">Financing that fits your purchase</h2>
             <p className="mt-3 lead">
-              We&rsquo;ll help you understand which programs make sense &mdash;
-              then compare the details together.
+              We’ll help you understand which programs make sense — then compare
+              the details together.
             </p>
           </div>
 
@@ -198,17 +197,17 @@ const HomePurchase = () => {
               {
                 icon: ShieldCheck,
                 title: "Conventional",
-                body: "A flexible option for buyers with steady credit and income. We&rsquo;ll walk through down payment and payment scenarios so you can compare with confidence.",
+                body: "A flexible option for buyers with steady credit and income. We’ll walk through down payment and payment scenarios so you can compare with confidence.",
               },
               {
                 icon: Home,
                 title: "FHA",
-                body: "Often a fit for buyers working with a smaller down payment or a shorter credit history. We&rsquo;ll explain how it works and whether it suits your situation.",
+                body: "Often a fit for buyers working with a smaller down payment or a shorter credit history. We’ll explain how it works and whether it suits your situation.",
               },
               {
                 icon: Users,
                 title: "VA",
-                body: "For eligible service members, veterans, and qualified family members. We&rsquo;ll help you understand your eligibility and how VA financing compares.",
+                body: "For eligible service members, veterans, and qualified family members. We’ll help you understand your eligibility and how VA financing compares.",
               },
             ].map(({ icon: Icon, title, body }) => (
               <div key={title} className="surface-card flex flex-col p-7">
@@ -242,9 +241,9 @@ const HomePurchase = () => {
                 </h3>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   New to this? We start with your questions and walk through the
-                  process step by step &mdash; from budget and timing to
-                  prequalification. It&rsquo;s a service we provide, not a
-                  separate loan.
+                  process step by step — from budget and timing to
+                  prequalification. It’s a service we provide, not a separate
+                  loan.
                 </p>
                 <Link
                   to="/contact-us"
@@ -310,7 +309,7 @@ const HomePurchase = () => {
             <h2 className="mt-3 h2">Buying a home, answered</h2>
             <p className="mt-4 lead">
               Straight answers to the questions buyers ask most. Have one that
-              isn&rsquo;t here? We&rsquo;re happy to talk it through.
+              isn’t here? We’re happy to talk it through.
             </p>
             <div className="mt-6">
               <Button asChild variant="quote">
@@ -375,9 +374,8 @@ const HomePurchase = () => {
                 Ready to take the next step?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-                Whether you&rsquo;re ready to apply or just have a few
-                questions, we&rsquo;ll help you find the right next move &mdash;
-                no pressure.
+                Whether you’re ready to apply or just have a few questions,
+                we’ll help you find the right next move — no pressure.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -393,7 +391,7 @@ const HomePurchase = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

@@ -109,7 +109,7 @@ export const InteractivePaymentCalculator = () => {
         <div className="border-b border-border pb-4 flex items-center justify-between">
           <h3 className="h3 flex items-center gap-2">
             <Sliders className="h-5 w-5 text-accent" />
-            Loan &amp; Property Inputs
+            Loan & Property Inputs
           </h3>
           <span className="text-xs text-muted-foreground">
             Adjust values below
@@ -262,7 +262,7 @@ export const InteractivePaymentCalculator = () => {
         {/* Optional Escrows */}
         <div className="space-y-4 pt-4 border-t border-border">
           <p className="text-xs font-semibold text-foreground uppercase tracking-wider">
-            Property Taxes, Insurance &amp; Fees (Monthly / Annual)
+            Property Taxes, Insurance & Fees (Monthly / Annual)
           </p>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -460,7 +460,7 @@ export const InteractivePaymentCalculator = () => {
               <div className="flex justify-between items-center">
                 <span className="flex items-center gap-2 text-primary-foreground/90">
                   <span className="h-2.5 w-2.5 rounded-full bg-accent" />
-                  Principal &amp; Interest
+                  Principal & Interest
                 </span>
                 <span className="font-semibold">
                   {formatCurrency(monthlyPrincipalAndInterest)}

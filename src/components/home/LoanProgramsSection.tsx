@@ -25,8 +25,8 @@ export const LoanProgramsSection = () => {
           <span className="eyebrow">Loan programs</span>
           <h2 className="mt-3 h2">Financing that fits your situation</h2>
           <p className="mt-3 lead">
-            We&rsquo;ll help you understand which programs make sense for your
-            goals &mdash; then compare the details together.
+            We’ll help you understand which programs make sense for your goals —
+            then compare the details together.
           </p>
         </div>
 
@@ -35,17 +35,17 @@ export const LoanProgramsSection = () => {
             {
               icon: ShieldCheck,
               title: "Conventional",
-              body: "A flexible option for buyers with steady credit and income. We&rsquo;ll walk through down payment and payment scenarios so you can compare with confidence.",
+              body: "A flexible option for buyers with steady credit and income. We’ll walk through down payment and payment scenarios so you can compare with confidence.",
             },
             {
               icon: Home,
               title: "FHA",
-              body: "Often a fit for buyers working with a smaller down payment or a shorter credit history. We&rsquo;ll explain how it works and whether it suits your situation.",
+              body: "Often a fit for buyers working with a smaller down payment or a shorter credit history. We’ll explain how it works and whether it suits your situation.",
             },
             {
               icon: Users,
               title: "VA",
-              body: "For eligible service members, veterans, and qualified family members. We&rsquo;ll help you understand your eligibility and how VA financing compares.",
+              body: "For eligible service members, veterans, and qualified family members. We’ll help you understand your eligibility and how VA financing compares.",
             },
           ].map(({ icon: Icon, title, body }) => (
             <div key={title} className="surface-card flex flex-col p-7">
@@ -72,9 +72,9 @@ export const LoanProgramsSection = () => {
               </h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                 New to this? We start with your questions and walk through the
-                process step by step &mdash; from budget and timing to
-                prequalification. It&rsquo;s a service we provide, not a
-                separate loan.
+                process step by step — from budget and timing to
+                prequalification. It’s a service we provide, not a separate
+                loan.
               </p>
               <Link
                 to="/home-purchase"

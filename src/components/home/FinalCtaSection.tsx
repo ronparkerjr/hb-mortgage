@@ -23,11 +23,11 @@ export const FinalCtaSection = () => {
           />
           <div className="relative mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Let&rsquo;s find your next step home
+              Let’s find your next step home
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-              Whether you&rsquo;re ready to apply or just have a few questions,
-              we&rsquo;ll help you take the right next step &mdash; no pressure.
+              Whether you’re ready to apply or just have a few questions, we’ll
+              help you take the right next step — no pressure.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Button asChild variant="cta" size="lg">
@@ -43,8 +43,7 @@ export const FinalCtaSection = () => {
               </Button>
             </div>
             <p className="mt-6 text-sm text-primary-foreground/70">
-              {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
-              {company.serviceArea}
+              {company.legalName} · NMLS #{company.nmls} · {company.serviceArea}
             </p>
           </div>
         </div>

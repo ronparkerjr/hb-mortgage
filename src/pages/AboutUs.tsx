@@ -72,8 +72,8 @@ const AboutUs = () => {
             </h2>
             <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
-                We start with your goals &mdash; the property you have in mind,
-                your timing, your budget, and the questions on your mind. Before
+                We start with your goals — the property you have in mind, your
+                timing, your budget, and the questions on your mind. Before
                 anyone pushes an application, we talk through payment estimates
                 and the financing that could fit your situation.
               </p>
@@ -87,7 +87,7 @@ const AboutUs = () => {
               <p>
                 Our approach is educational and personalized. We compare
                 available financing options, rates, and closing costs so you can
-                decide with clarity &mdash; without pressure and without
+                decide with clarity — without pressure and without
                 overpromising.
               </p>
             </div>
@@ -95,7 +95,7 @@ const AboutUs = () => {
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Button asChild variant="quote">
                 <Link to="/contact-us">
-                  Let&rsquo;s talk about your goals
+                  Let’s talk about your goals
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
@@ -114,8 +114,8 @@ const AboutUs = () => {
             <span className="eyebrow">What sets HB apart</span>
             <h2 className="mt-3 h2">A different kind of mortgage experience</h2>
             <p className="mt-3 lead">
-              The difference is in how we work &mdash; directly, patiently, and
-              with you at the center of every decision.
+              The difference is in how we work — directly, patiently, and with
+              you at the center of every decision.
             </p>
           </div>
 
@@ -124,7 +124,7 @@ const AboutUs = () => {
               {
                 icon: Users,
                 title: "A consistent point of contact",
-                body: "You stay with the HB team from your first conversation through closing &mdash; no handoff to someone you haven&rsquo;t met.",
+                body: "You stay with the HB team from your first conversation through closing — no handoff to someone you haven’t met.",
               },
               {
                 icon: GraduationCap,
@@ -134,7 +134,7 @@ const AboutUs = () => {
               {
                 icon: Compass,
                 title: "Options tailored to you",
-                body: "Financing shaped by your goals, property, budget, and timeline &mdash; not a one-size-fits-all script.",
+                body: "Financing shaped by your goals, property, budget, and timeline — not a one-size-fits-all script.",
               },
               {
                 icon: HeartHandshake,
@@ -164,8 +164,8 @@ const AboutUs = () => {
             <span className="eyebrow">How we work</span>
             <h2 className="mt-3 h2">Goals first, application when ready</h2>
             <p className="mt-3 lead">
-              We earn your trust by explaining the path &mdash; not by rushing
-              you into it.
+              We earn your trust by explaining the path — not by rushing you
+              into it.
             </p>
           </div>
 
@@ -174,7 +174,7 @@ const AboutUs = () => {
               {
                 step: "01",
                 title: "Start with your questions",
-                body: "Share your location, property type, budget, timeline, and what you&rsquo;re hoping to accomplish. Nothing is pulled or committed yet.",
+                body: "Share your location, property type, budget, timeline, and what you’re hoping to accomplish. Nothing is pulled or committed yet.",
               },
               {
                 step: "02",
@@ -184,7 +184,7 @@ const AboutUs = () => {
               {
                 step: "03",
                 title: "Move forward with support",
-                body: "HB helps coordinate the application, documentation, lender review, and closing process &mdash; staying involved throughout.",
+                body: "HB helps coordinate the application, documentation, lender review, and closing process — staying involved throughout.",
               },
             ].map(({ step, title, body }) => (
               <div
@@ -211,10 +211,10 @@ const AboutUs = () => {
                 aria-hidden="true"
               />
               <p className="text-sm leading-relaxed text-muted-foreground">
-                We explain HB&rsquo;s direct service confidently and help
-                coordinate the process &mdash; while making clear that formal
-                loan approval depends on the lender&rsquo;s underwriting review
-                of your completed application and the property.
+                We explain HB’s direct service confidently and help coordinate
+                the process — while making clear that formal loan approval
+                depends on the lender’s underwriting review of your completed
+                application and the property.
               </p>
             </div>
           </div>
@@ -230,10 +230,10 @@ const AboutUs = () => {
               Not a 9-to-5, check-the-box lender
             </h2>
             <p className="mt-3 lead text-primary-foreground/85">
-              We&rsquo;re available after hours and on weekends, we bring over
-              40 years of combined experience to every file, and we take pride
-              in pre-qualifying correctly so the loans we start actually reach
-              the closing table.
+              We’re available after hours and on weekends, we bring over 40
+              years of combined experience to every file, and we take pride in
+              pre-qualifying correctly so the loans we start actually reach the
+              closing table.
             </p>
           </div>
 
@@ -241,7 +241,7 @@ const AboutUs = () => {
             {[
               {
                 title: "Available after hours",
-                body: "We&rsquo;re not a 9-to-5 shop. Reach us evenings and weekends when your schedule allows.",
+                body: "We’re not a 9-to-5 shop. Reach us evenings and weekends when your schedule allows.",
               },
               {
                 title: "40+ years of experience",
@@ -249,11 +249,11 @@ const AboutUs = () => {
               },
               {
                 title: "Pre-qualification done right",
-                body: "We take pride in pre-qualifying correctly &mdash; so the loans we start reach the closing table.",
+                body: "We take pride in pre-qualifying correctly — so the loans we start reach the closing table.",
               },
               {
                 title: "Local, with real resources",
-                body: "We&rsquo;re local people with a network of resources to help with far more than just the loan.",
+                body: "We’re local people with a network of resources to help with far more than just the loan.",
               },
             ].map(({ title, body }) => (
               <div
@@ -280,12 +280,12 @@ const AboutUs = () => {
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Who we serve</span>
             <h2 className="mt-3 h2">
-              Built for buyers, homeowners, builders &amp; realtors
+              Built for buyers, homeowners, builders & realtors
             </h2>
             <p className="mt-3 lead">
-              Whether you&rsquo;re buying your first home, refinancing the one
-              you love, building new, or guiding clients as a real estate agent,
-              HB is ready to help.
+              Whether you’re buying your first home, refinancing the one you
+              love, building new, or guiding clients as a real estate agent, HB
+              is ready to help.
             </p>
           </div>
 
@@ -300,7 +300,7 @@ const AboutUs = () => {
               {
                 icon: HeartHandshake,
                 title: "Homeowners",
-                body: "Considering a refinance or your home equity options? We&rsquo;ll help you compare the trade-offs before you decide.",
+                body: "Considering a refinance or your home equity options? We’ll help you compare the trade-offs before you decide.",
                 link: {
                   label: "Review refinance options",
                   to: "/home-refinance",
@@ -355,11 +355,11 @@ const AboutUs = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Let&rsquo;s find your next step home
+                Let’s find your next step home
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-                Have a question or ready to get started? We&rsquo;ll help you
-                understand the right next move &mdash; no pressure.
+                Have a question or ready to get started? We’ll help you
+                understand the right next move — no pressure.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -375,7 +375,7 @@ const AboutUs = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

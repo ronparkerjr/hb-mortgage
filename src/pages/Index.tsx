@@ -120,8 +120,8 @@ const Index = () => {
             </div>
 
             <p className="mt-5 text-sm text-primary-foreground/75">
-              Start with your questions. We&rsquo;ll help you understand the
-              next step.
+              Start with your questions. We’ll help you understand the next
+              step.
             </p>
 
             {/* Service-area trust line */}
@@ -161,8 +161,8 @@ const Index = () => {
             <span className="eyebrow">Where do you want to start?</span>
             <h2 className="mt-3 h2">Three clear paths forward</h2>
             <p className="mt-3 lead">
-              Tell us your goal. We&rsquo;ll walk through your numbers and
-              options &mdash; no pressure, no jargon.
+              Tell us your goal. We’ll walk through your numbers and options —
+              no pressure, no jargon.
             </p>
           </div>
 
@@ -221,8 +221,8 @@ const Index = () => {
               </div>
               <h3 className="mt-5 h3">Explore home equity options</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                Curious about tapping your home&rsquo;s equity? Let&rsquo;s talk
-                through what may be available for your situation.
+                Curious about tapping your home’s equity? Let’s talk through
+                what may be available for your situation.
               </p>
               <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
                 <MessageSquare className="h-4 w-4" aria-hidden="true" />
@@ -241,7 +241,7 @@ const Index = () => {
             <span className="font-semibold text-foreground">
               {company.serviceArea}
             </span>{" "}
-            &middot; {company.legalName} &middot; NMLS #{company.nmls}
+            · {company.legalName} · NMLS #{company.nmls}
           </p>
         </div>
       </section>
@@ -275,10 +275,10 @@ const Index = () => {
             <span className="eyebrow">Personal guidance</span>
             <h2 className="mt-3 h2">From first question to closing</h2>
             <p className="mt-4 lead">
-              You won&rsquo;t be handed off to an unfamiliar bank contact. The
-              HB team stays with you through every step &mdash; answering
-              questions, explaining your options, and coordinating the details
-              that move your loan forward.
+              You won’t be handed off to an unfamiliar bank contact. The HB team
+              stays with you through every step — answering questions,
+              explaining your options, and coordinating the details that move
+              your loan forward.
             </p>
 
             <ul className="mt-7 space-y-4">
@@ -296,7 +296,7 @@ const Index = () => {
                 {
                   icon: SlidersHorizontal,
                   title: "Options tailored to you",
-                  body: "Financing choices shaped by your goals, property, budget, and timeline &mdash; not a one-size script.",
+                  body: "Financing choices shaped by your goals, property, budget, and timeline — not a one-size-fits-all script.",
                 },
                 {
                   icon: Handshake,
@@ -321,15 +321,15 @@ const Index = () => {
             </ul>
 
             <p className="mt-6 text-sm text-muted-foreground">
-              We&rsquo;ll compare available rates and closing costs so you can
-              see the trade-offs &mdash; without promising the lowest rate or
-              guaranteed savings.
+              We’ll compare available rates and closing costs so you can see the
+              trade-offs — without promising the lowest rate or guaranteed
+              savings.
             </p>
 
             <div className="mt-7">
               <Button asChild variant="cta" size="lg">
                 <Link to="/contact-us">
-                  Let&rsquo;s talk about your goals
+                  Let’s talk about your goals
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
@@ -345,8 +345,8 @@ const Index = () => {
             <span className="eyebrow">How it works</span>
             <h2 className="mt-3 h2">A clear path forward</h2>
             <p className="mt-3 lead">
-              Three straightforward steps &mdash; no pressure, no jargon. We
-              start with your questions and help you understand the next move.
+              Three straightforward steps — no pressure, no jargon. We start
+              with your questions and help you understand the next move.
             </p>
           </div>
 
@@ -365,7 +365,7 @@ const Index = () => {
               {
                 step: "03",
                 title: "Move forward with support",
-                body: "HB helps coordinate the application, documentation, lender review, and closing process &mdash; staying involved throughout.",
+                body: "HB helps coordinate the application, documentation, lender review, and closing process — staying involved throughout.",
               },
             ].map(({ step, title, body }) => (
               <div
@@ -392,8 +392,8 @@ const Index = () => {
             <p>
               A conversation helps you understand your options and next steps.
               Formal loan approval depends on lender underwriting review, and a
-              credit check is part of the application process when you&rsquo;re
-              ready to move forward.
+              credit check is part of the application process when you’re ready
+              to move forward.
             </p>
           </div>
 

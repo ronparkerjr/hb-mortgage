@@ -99,7 +99,7 @@ export const Blog = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Industry News</span>
-            <h2 className="mt-3 h2">Mortgage &amp; Real Estate Articles</h2>
+            <h2 className="mt-3 h2">Mortgage & Real Estate Articles</h2>
             <p className="mt-3 lead">
               Educational reading to help you make informed decisions.
             </p>
@@ -137,7 +137,7 @@ export const Blog = () => {
                     to="/contact-us"
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"
                   >
-                    Read &amp; discuss with an expert
+                    Read & discuss with an expert
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </div>

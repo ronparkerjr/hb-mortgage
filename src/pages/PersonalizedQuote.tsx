@@ -59,10 +59,10 @@ const PersonalizedQuote = () => {
               Request a personalized conversation
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-primary-foreground/85">
-              Instead of a generic rate table, let&rsquo;s talk through your
-              goals, property, budget, and timing. We&rsquo;ll walk through
-              estimated payments, suitable financing options, and closing costs
-              &mdash; so you can decide with clarity.
+              Instead of a generic rate table, let’s talk through your goals,
+              property, budget, and timing. We’ll walk through estimated
+              payments, suitable financing options, and closing costs — so you
+              can decide with clarity.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button
@@ -88,8 +88,7 @@ const PersonalizedQuote = () => {
               </Button>
             </div>
             <p className="mt-5 text-sm text-primary-foreground/75">
-              {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
-              {company.serviceArea}
+              {company.legalName} · NMLS #{company.nmls} · {company.serviceArea}
             </p>
           </div>
         </div>
@@ -99,11 +98,11 @@ const PersonalizedQuote = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">What You&rsquo;ll Get</span>
+            <span className="eyebrow">What You’ll Get</span>
             <h2 className="mt-3 h2">A Conversation, Not a Sales Pitch</h2>
             <p className="mt-3 lead">
-              Share what you have in mind, and we&rsquo;ll help you understand
-              the trade-offs before any application.
+              Share what you have in mind, and we’ll help you understand the
+              trade-offs before any application.
             </p>
           </div>
 
@@ -112,7 +111,7 @@ const PersonalizedQuote = () => {
               {
                 icon: Calculator,
                 title: "Estimated payments",
-                body: "We discuss monthly payment estimates based on your scenario &mdash; clearly labeled as estimates, not an offer to lend.",
+                body: "We discuss monthly payment estimates based on your scenario — clearly labeled as estimates, not an offer to lend.",
               },
               {
                 icon: FileText,
@@ -122,7 +121,7 @@ const PersonalizedQuote = () => {
               {
                 icon: HelpCircle,
                 title: "Clear next steps",
-                body: "When you&rsquo;re ready, we&rsquo;ll outline the path to prequalification or application &mdash; at your pace.",
+                body: "When you’re ready, we’ll outline the path to prequalification or application — at your pace.",
               },
             ].map(({ icon: Icon, title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
@@ -145,10 +144,10 @@ const PersonalizedQuote = () => {
                 aria-hidden="true"
               />
               <p className="text-sm leading-relaxed text-muted-foreground">
-                We don&rsquo;t promise the lowest rate, guaranteed approval, or
+                We don’t promise the lowest rate, guaranteed approval, or
                 universal savings. Estimates are illustrative; formal approval
-                depends on the lender&rsquo;s underwriting review of your
-                completed application and the property. A conversation does not
+                depends on the lender’s underwriting review of your completed
+                application and the property. A conversation does not
                 automatically pull your credit.
               </p>
             </div>
@@ -163,16 +162,16 @@ const PersonalizedQuote = () => {
             <span className="eyebrow">Start here</span>
             <h2 className="mt-3 h2">Tell us about your goals</h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-              Share a few details and we&rsquo;ll reach out to walk through your
-              options. This is a conversation request &mdash; not a loan
-              application, and not a commitment to lend.
+              Share a few details and we’ll reach out to walk through your
+              options. This is a conversation request — not a loan application,
+              and not a commitment to lend.
             </p>
             <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
               {[
                 "Buying or refinancing in Maine or New Hampshire.",
-                "Residential mortgages only &mdash; no commercial lending.",
+                "Residential mortgages only — no commercial lending.",
                 "You work directly with the HB team throughout.",
-                "Home equity inquiries welcome &mdash; we&rsquo;ll confirm available products with you.",
+                "Home equity inquiries welcome — we’ll confirm available products with you.",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <ShieldCheck
@@ -216,8 +215,8 @@ const PersonalizedQuote = () => {
                 Ready to move faster?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-                If you&rsquo;re ready to apply, you can start your application
-                directly &mdash; or keep the conversation going first.
+                If you’re ready to apply, you can start your application
+                directly — or keep the conversation going first.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -234,7 +233,7 @@ const PersonalizedQuote = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

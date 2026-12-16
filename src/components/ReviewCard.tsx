@@ -118,7 +118,7 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
 
         {/* Review body text */}
         <p className="mt-2 text-sm italic leading-relaxed text-foreground/90">
-          &ldquo;{displayText}&rdquo;
+          “{displayText}”
         </p>
 
         {isLong && (

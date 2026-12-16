@@ -492,15 +492,14 @@ export const LoanProcess = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-3xl rounded-[var(--radius)] border border-border bg-card p-8 text-center shadow-sm sm:p-10">
-            <span className="eyebrow">Secure &amp; private</span>
+            <span className="eyebrow">Secure & private</span>
             <h2 className="mt-3 h2">Secure document upload</h2>
             <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
               Need to share income, asset, or identification documents? The most
               secure way is through our online application portal, which
               protects your information end to end. Not ready to apply yet?
-              Reach out and we&rsquo;ll guide you to a secure, private channel
-              &mdash; please don&rsquo;t email sensitive documents to a public
-              address.
+              Reach out and we’ll guide you to a secure, private channel —
+              please don’t email sensitive documents to a public address.
             </p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <Button asChild variant="cta" size="lg">

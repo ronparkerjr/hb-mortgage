@@ -50,9 +50,9 @@ const ContactUs = () => {
             <span className="eyebrow">Get in touch</span>
             <h2 className="mt-3 h2">Contact information</h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-              Prefer to reach out directly? Here&rsquo;s how to connect with our
-              Saco office. We&rsquo;ll help you understand the right next move
-              &mdash; no pressure.
+              Prefer to reach out directly? Here’s how to connect with our Saco
+              office. We’ll help you understand the right next move — no
+              pressure.
             </p>
 
             <div className="mt-7 space-y-4">
@@ -150,7 +150,7 @@ const ContactUs = () => {
                   >
                     start your application here
                   </a>
-                  , or reach out first and we&rsquo;ll walk you through the next
+                  , or reach out first and we’ll walk you through the next
                   steps.
                 </p>
               </div>
@@ -181,9 +181,8 @@ const ContactUs = () => {
                 Prefer to Talk It Through First?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
-                We&rsquo;re happy to start with your questions &mdash; payment
-                estimates, program options, and the right next step for your
-                situation.
+                We’re happy to start with your questions — payment estimates,
+                program options, and the right next step for your situation.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button asChild variant="cta" size="lg">
@@ -200,7 +199,7 @@ const ContactUs = () => {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-primary-foreground/70">
-                {company.legalName} &middot; NMLS #{company.nmls} &middot;{" "}
+                {company.legalName} · NMLS #{company.nmls} ·{" "}
                 {company.serviceArea}
               </p>
             </div>

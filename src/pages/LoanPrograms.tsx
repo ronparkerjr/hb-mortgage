@@ -173,7 +173,7 @@ export const LoanPrograms = () => {
             />
             <p>
               <strong className="font-semibold text-foreground">
-                Underwriting &amp; Qualification Note:
+                Underwriting & Qualification Note:
               </strong>{" "}
               All mortgage applications are subject to formal lender
               underwriting review, credit check, and appraisal (if required).
@@ -204,7 +204,7 @@ export const LoanPrograms = () => {
               },
               {
                 title: "DSCR Loans",
-                body: "Debt Service Coverage Ratio loans qualify investors based on a property&rsquo;s rental income rather than personal income &mdash; ideal for investment properties.",
+                body: "Debt Service Coverage Ratio loans qualify investors based on a property’s rental income rather than personal income — ideal for investment properties.",
               },
               {
                 title: "Bank Statement Loans",
@@ -216,7 +216,7 @@ export const LoanPrograms = () => {
               },
               {
                 title: "New Construction Loans",
-                body: "Financing for newly built homes, with options that align draws and closings with your builder&rsquo;s construction timeline.",
+                body: "Financing for newly built homes, with options that align draws and closings with your builder’s construction timeline.",
               },
               {
                 title: "HELOCs",
@@ -224,7 +224,7 @@ export const LoanPrograms = () => {
               },
               {
                 title: "HELOANS",
-                body: "Home Equity Loans provide a lump sum up front with a fixed rate and predictable payments &mdash; a steady way to tap your equity.",
+                body: "Home Equity Loans provide a lump sum up front with a fixed rate and predictable payments — a steady way to tap your equity.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
@@ -244,7 +244,7 @@ export const LoanPrograms = () => {
             />
             <p>
               <strong className="font-semibold text-foreground">
-                Underwriting &amp; Qualification Note:
+                Underwriting & Qualification Note:
               </strong>{" "}
               All mortgage applications are subject to formal lender
               underwriting review, credit check, and appraisal (if required).
@@ -263,28 +263,28 @@ export const LoanPrograms = () => {
             <h2 className="mt-3 h2">A broker vs. a bank</h2>
             <p className="mt-3 lead">
               Over the last decade, mortgage brokers have steadily grown their
-              share of new home-loan originations &mdash; and for good reason.
-              Here&rsquo;s why working with a broker can be the smarter choice.
+              share of new home-loan originations — and for good reason. Here’s
+              why working with a broker can be the smarter choice.
             </p>
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                title: "Licensed &amp; accountable",
-                body: "Brokers are licensed, regulated professionals who answer directly to you &mdash; not to a single institution&rsquo;s quotas.",
+                title: "Licensed & accountable",
+                body: "Brokers are licensed, regulated professionals who answer directly to you — not to a single institution’s quotas.",
               },
               {
                 title: "Faster",
-                body: "Brokers shop multiple lenders at once, so you don&rsquo;t wait in a single bank&rsquo;s queue. We keep your file moving.",
+                body: "Brokers shop multiple lenders at once, so you don’t wait in a single bank’s queue. We keep your file moving.",
               },
               {
                 title: "Cheaper",
-                body: "By comparing lenders, we help you find competitive rates and closing costs &mdash; without overpromising the lowest rate.",
+                body: "By comparing lenders, we help you find competitive rates and closing costs — without overpromising the lowest rate.",
               },
               {
                 title: "Easier",
-                body: "One team, one application, one point of contact. We handle the coordination so you don&rsquo;t start over with every lender.",
+                body: "One team, one application, one point of contact. We handle the coordination so you don’t start over with every lender.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
@@ -302,8 +302,8 @@ export const LoanPrograms = () => {
 
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground">
             Brokers now originate a substantial and growing share of new
-            mortgages nationwide &mdash; a shift driven by borrowers who want
-            choice, speed, and a team that shops on their behalf.
+            mortgages nationwide — a shift driven by borrowers who want choice,
+            speed, and a team that shops on their behalf.
           </p>
         </div>
       </section>
