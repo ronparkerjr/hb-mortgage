@@ -47,8 +47,8 @@ const ContactUs = () => {
         <div className="container-hb grid grid-cols-1 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
           {/* Contact details */}
           <div>
-            <span className="eyebrow">Get In Touch</span>
-            <h2 className="mt-3 h2">Contact Information</h2>
+            <span className="eyebrow">Get in touch</span>
+            <h2 className="mt-3 h2">Contact information</h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
               Prefer to reach out directly? Here&rsquo;s how to connect with our
               Saco office. We&rsquo;ll help you understand the right next move

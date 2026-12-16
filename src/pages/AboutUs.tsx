@@ -39,8 +39,8 @@ const AboutUs = () => {
             "Home Base Mortgage Group is a local Maine and New Hampshire residential mortgage team. Work directly with us from first question to closing — educational, personalized service, no handoffs.",
           path: "/about-us",
         }}
-        primaryCta={{ label: "Talk With Our Team", to: "/contact-us" }}
-        secondaryCta={{ label: "Start My Application", to: APPLY_URL }}
+        primaryCta={{ label: "Talk with our team", to: "/contact-us" }}
+        secondaryCta={{ label: "Start my application", to: APPLY_URL }}
       />
 
       {/* ===================== SERVICE PHILOSOPHY ===================== */}
@@ -66,7 +66,7 @@ const AboutUs = () => {
           </div>
 
           <div className="order-1 lg:order-2">
-            <span className="eyebrow">Our Approach</span>
+            <span className="eyebrow">Our approach</span>
             <h2 className="mt-3 h2">
               Personal guidance, from first question to closing
             </h2>
@@ -111,7 +111,7 @@ const AboutUs = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">What Sets HB Apart</span>
+            <span className="eyebrow">What sets HB apart</span>
             <h2 className="mt-3 h2">A different kind of mortgage experience</h2>
             <p className="mt-3 lead">
               The difference is in how we work &mdash; directly, patiently, and
@@ -161,7 +161,7 @@ const AboutUs = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">How We Work</span>
+            <span className="eyebrow">How we work</span>
             <h2 className="mt-3 h2">Goals first, application when ready</h2>
             <p className="mt-3 lead">
               We earn your trust by explaining the path &mdash; not by rushing
@@ -278,7 +278,7 @@ const AboutUs = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Who We Serve</span>
+            <span className="eyebrow">Who we serve</span>
             <h2 className="mt-3 h2">
               Built for buyers, homeowners, builders &amp; realtors
             </h2>

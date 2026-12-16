@@ -53,10 +53,10 @@ const PersonalizedQuote = () => {
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] backdrop-blur-sm">
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-              No Pressure, No Obligation
+              No pressure, no obligation
             </span>
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl">
-              Request a Personalized Conversation
+              Request a personalized conversation
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-primary-foreground/85">
               Instead of a generic rate table, let&rsquo;s talk through your
@@ -160,8 +160,8 @@ const PersonalizedQuote = () => {
       <section className="section bg-secondary/40">
         <div className="container-hb grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <span className="eyebrow">Start Here</span>
-            <h2 className="mt-3 h2">Tell Us About Your Goals</h2>
+            <span className="eyebrow">Start here</span>
+            <h2 className="mt-3 h2">Tell us about your goals</h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
               Share a few details and we&rsquo;ll reach out to walk through your
               options. This is a conversation request &mdash; not a loan
@@ -213,7 +213,7 @@ const PersonalizedQuote = () => {
             />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="h2 text-primary-foreground">
-                Ready to Move Faster?
+                Ready to move faster?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
                 If you&rsquo;re ready to apply, you can start your application

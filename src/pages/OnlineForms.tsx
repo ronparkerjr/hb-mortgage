@@ -61,7 +61,7 @@ export const OnlineForms = () => {
           <div className="mx-auto max-w-3xl">
             <div className="text-center">
               <span className="eyebrow">Downloadable PDFs</span>
-              <h2 className="mt-3 h2">Mortgage Application Documents</h2>
+              <h2 className="mt-3 h2">Mortgage application documents</h2>
               <p className="mt-3 lead">
                 The application should ideally be completed with the assistance
                 of a mortgage professional. You can download and print these PDF

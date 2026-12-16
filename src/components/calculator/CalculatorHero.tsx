@@ -28,7 +28,7 @@ export const CalculatorHero = () => (
       <div className="mx-auto max-w-3xl text-center">
         <span className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.16em] backdrop-blur-sm">
           <Calculator className="h-3.5 w-3.5" aria-hidden="true" />
-          Interactive Planning Tools
+          Interactive planning tools
         </span>
 
         <h1 className="mt-4 font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">

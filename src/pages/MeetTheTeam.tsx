@@ -106,7 +106,7 @@ const MeetTheTeam = () => {
   return (
     <>
       <CompactHero
-        eyebrow="Our Team"
+        eyebrow="Our team"
         title="Meet the team behind your mortgage"
         subtitle="Home Base Mortgage Group is a local team — not a call center. The people you meet at the start are the same people who help you reach the closing table."
         bgImage={heroImg}
@@ -117,8 +117,8 @@ const MeetTheTeam = () => {
             "Meet the local loan originators and team at Home Base Mortgage Group, serving homebuyers and homeowners across Maine and New Hampshire.",
           path: "/meet-the-team",
         }}
-        primaryCta={{ label: "Talk With Our Team", to: "/contact-us" }}
-        secondaryCta={{ label: "Start My Application", to: APPLY_URL }}
+        primaryCta={{ label: "Talk with our team", to: "/contact-us" }}
+        secondaryCta={{ label: "Start my application", to: APPLY_URL }}
       />
 
       {/* ===================== FEATURED TEAM MEMBERS ===================== */}

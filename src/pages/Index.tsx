@@ -103,7 +103,7 @@ const Index = () => {
                 className="border border-white shadow-md hover:border-white"
               >
                 <Link to="/contact-us">
-                  Talk With a Mortgage Expert
+                  Talk with a mortgage expert
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
@@ -114,7 +114,7 @@ const Index = () => {
                 className="border border-white shadow-md hover:border-white"
               >
                 <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                  Start My Application
+                  Start my application
                 </a>
               </Button>
             </div>
@@ -272,7 +272,7 @@ const Index = () => {
 
           {/* Copy column */}
           <div className="order-1 lg:order-2">
-            <span className="eyebrow">Personal Guidance</span>
+            <span className="eyebrow">Personal guidance</span>
             <h2 className="mt-3 h2">From first question to closing</h2>
             <p className="mt-4 lead">
               You won&rsquo;t be handed off to an unfamiliar bank contact. The
@@ -329,7 +329,7 @@ const Index = () => {
             <div className="mt-7">
               <Button asChild variant="cta" size="lg">
                 <Link to="/contact-us">
-                  Let&rsquo;s Talk About Your Goals
+                  Let&rsquo;s talk about your goals
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
@@ -342,7 +342,7 @@ const Index = () => {
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">How It Works</span>
+            <span className="eyebrow">How it works</span>
             <h2 className="mt-3 h2">A clear path forward</h2>
             <p className="mt-3 lead">
               Three straightforward steps &mdash; no pressure, no jargon. We
@@ -405,7 +405,7 @@ const Index = () => {
               className="bg-primary text-primary-foreground hover:bg-primary/90"
             >
               <Link to="/contact-us">
-                Start With Your Questions
+                Start with your questions
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </Button>

@@ -76,7 +76,7 @@ export const Uploads = () => {
   return (
     <>
       <CompactHero
-        eyebrow="Secure Uploads"
+        eyebrow="Secure uploads"
         title="Send us your documents securely"
         subtitle="To protect your personal information, we don't accept tax returns, pay stubs, or bank statements by email. Secure document upload is built into our online application."
         bgImage={HERO_IMG}
@@ -87,15 +87,15 @@ export const Uploads = () => {
             "Upload pay stubs, tax returns, bank statements, and other mortgage documents securely through the HB Mortgage Group online application portal. Please don't email sensitive documents.",
           path: "/uploads",
         }}
-        primaryCta={{ label: "Start Secure Upload", to: APPLY_URL }}
-        secondaryCta={{ label: "Talk With Our Team", to: "/contact-us" }}
+        primaryCta={{ label: "Start secure upload", to: APPLY_URL }}
+        secondaryCta={{ label: "Talk with our team", to: "/contact-us" }}
       />
 
       {/* ===================== WHY UPLOAD SECURELY ===================== */}
       <section className="section">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Safe Document Handling</span>
+            <span className="eyebrow">Safe document handling</span>
             <h2 className="mt-3 h2">Why we use a secure portal</h2>
             <p className="mt-3 lead">
               Mortgage paperwork includes your Social Security number, income,
@@ -124,7 +124,7 @@ export const Uploads = () => {
       <section className="section bg-primary/5">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">How It Works</span>
+            <span className="eyebrow">How it works</span>
             <h2 className="mt-3 h2">Three steps to upload</h2>
             <p className="mt-3 lead">
               Secure upload is part of the application, so there is nothing
@@ -152,7 +152,7 @@ export const Uploads = () => {
           <div className="mt-10 text-center">
             <Button asChild variant="cta" size="lg">
               <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                Start Secure Upload
+                Start secure upload
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </Button>
@@ -165,7 +165,7 @@ export const Uploads = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-3xl">
             <div className="text-center">
-              <span className="eyebrow">What To Have Ready</span>
+              <span className="eyebrow">What to have ready</span>
               <h2 className="mt-3 h2">Documents we may ask you to upload</h2>
               <p className="mt-3 lead">
                 Your exact list depends on your loan program and how you are
@@ -248,7 +248,7 @@ export const Uploads = () => {
                 className="border border-white shadow-md hover:border-white"
               >
                 <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                  Start Secure Upload
+                  Start secure upload
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </Button>

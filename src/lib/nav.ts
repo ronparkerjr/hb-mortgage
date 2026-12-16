@@ -40,7 +40,7 @@ export const primaryNav: NavTop[] = [
     to: "/about-us",
   },
   {
-    label: "Buy a Home",
+    label: "Buy a home",
     to: "/home-purchase",
   },
   {
@@ -48,7 +48,7 @@ export const primaryNav: NavTop[] = [
     to: "/home-refinance",
   },
   {
-    label: "Mortgage Calculators",
+    label: "Mortgage calculators",
     to: "/mortgage-calculators",
   },
   {
@@ -63,14 +63,14 @@ export const primaryNav: NavTop[] = [
           icon: Users,
         },
         {
-          label: "Loan Programs",
+          label: "Loan programs",
           to: "/loan-programs",
           description:
             "Conventional, FHA, VA, and alternative residential options.",
           icon: FileText,
         },
         {
-          label: "Loan Process",
+          label: "Loan process",
           to: "/loan-process",
           description: "What to expect from application to closing.",
           icon: RefreshCw,
@@ -82,7 +82,7 @@ export const primaryNav: NavTop[] = [
           icon: Upload,
         },
         {
-          label: "Our Reviews",
+          label: "Our reviews",
           to: "/#client-reviews",
           description: "Verified client feedback from Google.",
           icon: Star,
@@ -111,19 +111,19 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
   {
     title: "Buy & Refinance",
     links: [
-      { label: "Home Purchase", to: "/home-purchase" },
+      { label: "Home purchase", to: "/home-purchase" },
       { label: "Refinance", to: "/home-refinance" },
-      { label: "Loan Programs", to: "/loan-programs" },
-      { label: "Mortgage Calculators", to: "/mortgage-calculators" },
+      { label: "Loan programs", to: "/loan-programs" },
+      { label: "Mortgage calculators", to: "/mortgage-calculators" },
     ],
   },
   {
     title: "Resources",
     links: [
-      { label: "Loan Process", to: "/loan-process" },
+      { label: "Loan process", to: "/loan-process" },
       { label: "Uploads", to: "/uploads" },
       { label: "Meet the Team", to: "/meet-the-team" },
-      { label: "Our Reviews", to: "/#client-reviews" },
+      { label: "Our reviews", to: "/#client-reviews" },
       {
         label: "Leave a Review",
         to: "#",
@@ -134,7 +134,7 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
   {
     title: "About",
     links: [
-      { label: "About Us", to: "/about-us" },
+      { label: "About us", to: "/about-us" },
       { label: "Contact", to: "/contact-us" },
     ],
   },
@@ -142,9 +142,9 @@ export const footerNav: { title: string; links: NavLeaf[] }[] = [
 
 export const legalLinks: NavLeaf[] = [
   { label: "Legal", to: "/legal" },
-  { label: "Privacy Policy", to: "/privacy-policy" },
-  { label: "Accessibility Statement", to: "/accessibility-statement" },
-  { label: "Site Map", to: "/site-map" },
+  { label: "Privacy policy", to: "/privacy-policy" },
+  { label: "Accessibility statement", to: "/accessibility-statement" },
+  { label: "Site map", to: "/site-map" },
 ];
 
 /** Verified HB online application destination (Blink Mortgage). */

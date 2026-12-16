@@ -219,7 +219,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
         <div className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-            Verified Client Feedback
+            Verified client feedback
           </div>
 
           <h2 className="mt-4 h2">What our clients say on Google</h2>
@@ -294,7 +294,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                   rel="noopener noreferrer"
                 >
                   <ExternalLink className="h-3.5 w-3.5 text-primary" />
-                  Read Google Reviews
+                  Read Google reviews
                 </a>
               </Button>
               <Button

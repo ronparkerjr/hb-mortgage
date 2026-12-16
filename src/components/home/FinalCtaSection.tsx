@@ -32,13 +32,13 @@ export const FinalCtaSection = () => {
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Button asChild variant="cta" size="lg">
                 <Link to="/contact-us">
-                  Talk With a Mortgage Expert
+                  Talk with a mortgage expert
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
               <Button asChild variant="onDarkOutline" size="lg">
                 <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                  Start My Application
+                  Start my application
                 </a>
               </Button>
             </div>

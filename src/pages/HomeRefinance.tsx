@@ -275,7 +275,7 @@ const HomeRefinance = () => {
               </div>
               <div className="flex-1">
                 <h2 className="h3">
-                  Let&rsquo;s Talk Through Your Current Loan
+                  Let&rsquo;s talk through your current loan
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   The best first step is a conversation. Share your goals and

@@ -22,7 +22,7 @@ export const LoanProgramsSection = () => {
     <section className="section bg-primary/5">
       <div className="container-hb">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow">Loan Programs</span>
+          <span className="eyebrow">Loan programs</span>
           <h2 className="mt-3 h2">Financing that fits your situation</h2>
           <p className="mt-3 lead">
             We&rsquo;ll help you understand which programs make sense for your

@@ -85,8 +85,8 @@ export const CompactHero = ({
   bgImage,
   bgAlt,
   meta,
-  primaryCta = { label: "Talk With a Mortgage Expert", to: "/contact-us" },
-  secondaryCta = { label: "Start My Application", to: APPLY_URL },
+  primaryCta = { label: "Talk with a mortgage expert", to: "/contact-us" },
+  secondaryCta = { label: "Start my application", to: APPLY_URL },
 }: CompactHeroProps) => {
   usePageMeta(meta);
 

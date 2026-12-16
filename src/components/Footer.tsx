@@ -51,11 +51,11 @@ export const Footer = () => {
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2">
             <Button asChild variant="onDarkOutline" size="sm">
-              <Link to="/personalized-quote">Get a Quote</Link>
+              <Link to="/personalized-quote">Get a free quote</Link>
             </Button>
             <Button asChild variant="onDark" size="sm">
               <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                Apply Now
+                Apply now
               </a>
             </Button>
           </div>

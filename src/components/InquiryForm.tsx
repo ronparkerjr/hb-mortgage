@@ -357,7 +357,7 @@ export const InquiryForm = ({
           ) : (
             <>
               <Send className="h-4 w-4" aria-hidden="true" />
-              Click Here To Submit!
+              Click here to submit!
             </>
           )}
         </Button>

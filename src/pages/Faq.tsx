@@ -43,8 +43,8 @@ export const Faq = () => {
         <div className="container-hb">
           <div className="mx-auto max-w-4xl">
             <div className="text-center">
-              <span className="eyebrow">Expert Answers</span>
-              <h2 className="mt-3 h2">Frequently Asked Questions</h2>
+              <span className="eyebrow">Expert answers</span>
+              <h2 className="mt-3 h2">Frequently asked questions</h2>
               <p className="mt-3 lead">
                 Browse complete explanations sourced directly from HB Mortgage
                 Group.

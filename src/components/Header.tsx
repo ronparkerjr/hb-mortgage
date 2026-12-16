@@ -270,11 +270,11 @@ export const Header = () => {
           {/* Desktop CTAs */}
           <div className="hidden items-center gap-2 lg:flex">
             <Button asChild variant="quote" size="sm">
-              <Link to="/personalized-quote">Get a Free Quote</Link>
+              <Link to="/personalized-quote">Get a free quote</Link>
             </Button>
             <Button asChild variant="cta" size="sm">
               <a href={APPLY_URL} target="_blank" rel="noopener noreferrer">
-                Apply Now
+                Apply now
               </a>
             </Button>
           </div>
@@ -316,7 +316,7 @@ export const Header = () => {
                   <div className="mt-2 flex flex-col gap-2 border-t border-border pt-4">
                     <Button asChild variant="quote" className="w-full">
                       <SheetClose asChild>
-                        <Link to="/personalized-quote">Get a Free Quote</Link>
+                        <Link to="/personalized-quote">Get a free quote</Link>
                       </SheetClose>
                     </Button>
                     <Button asChild variant="cta" className="w-full">
@@ -326,7 +326,7 @@ export const Header = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          Apply Now
+                          Apply now
                         </a>
                       </SheetClose>
                     </Button>

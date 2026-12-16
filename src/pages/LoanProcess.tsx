@@ -522,7 +522,7 @@ export const LoanProcess = () => {
         <div className="container-hb text-center">
           <div className="mx-auto max-w-2xl">
             <h2 className="h2 text-primary-foreground">
-              Ready to Start Your Loan Process?
+              Ready to start your loan process?
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85">
               Talk directly with the HB team to calculate your buying power or

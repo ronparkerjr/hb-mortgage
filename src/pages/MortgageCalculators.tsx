@@ -29,8 +29,8 @@ export const MortgageCalculators = () => {
           <div className="mb-10">
             <div className="flex items-center justify-between">
               <div>
-                <span className="eyebrow">Interactive Estimator</span>
-                <h2 className="mt-1 h2">Monthly Payment Breakdown</h2>
+                <span className="eyebrow">Interactive estimator</span>
+                <h2 className="mt-1 h2">Monthly payment breakdown</h2>
               </div>
               <p className="hidden text-sm text-muted-foreground md:block">
                 Tailored for homebuyers in {company.serviceArea}
@@ -99,8 +99,8 @@ export const MortgageCalculators = () => {
       <section className="section bg-secondary/30">
         <div className="container-hb">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Complete Suite</span>
-            <h2 className="mt-2 h2">All Mortgage Calculators &amp; Tools</h2>
+            <span className="eyebrow">Complete suite</span>
+            <h2 className="mt-2 h2">All mortgage calculators &amp; tools</h2>
             <p className="mt-3 lead">
               Explore specialized calculators for refinancing, home
               affordability, debt consolidation, and point comparisons.
