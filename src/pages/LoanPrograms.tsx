@@ -220,6 +220,10 @@ export const LoanPrograms = () => {
                 title: "Home Equity Loans",
                 body: "Home equity loans provide a lump sum up front with a fixed rate and predictable payments — a steady way to tap your equity.",
               },
+              {
+                title: "Manufactured Housing",
+                body: "Financing for manufactured homes is available when the mobile home is permanently affixed to its own land. We’ll help you confirm the property meets program requirements before you apply.",
+              },
             ].map(({ title, body }) => (
               <div key={title} className="surface-card flex flex-col p-6">
                 <h3 className="h3">{title}</h3>
