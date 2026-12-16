@@ -72,11 +72,11 @@ const Index = () => {
         <div className="container-hb relative grid grid-cols-1 items-center gap-10 pt-10 pb-16 md:grid-cols-[1.1fr_0.9fr] md:gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:pt-12 lg:pb-24">
           {/* Copy column */}
           <div className="max-w-2xl">
-            <div className="mb-6">
+            <div className="mb-5">
               <img
                 src="https://vibe.filesafe.space/1788700173943534517/attachments/667435df-7414-4816-adec-0a4ac4c68974.png"
                 alt="5.0 Google Reviews - Trusted by Homeowners"
-                className="h-28 sm:h-32 w-auto object-contain drop-shadow-md"
+                className="h-24 sm:h-28 w-auto object-contain drop-shadow-md"
               />
             </div>
 
